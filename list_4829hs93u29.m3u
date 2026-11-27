@@ -26,6 +26,9 @@ https://tf1-hd.vercel.app/tfx/playlist.m3u8
 #EXTINF:-1 group-title="FRENCH CHANNELS" tvg-logo="",Arte
 #EXTVLCOPT:network-caching=1000
 https://tf1-hd.vercel.app/arte/playlist.m3u8
+#EXTINF:-1 group-title="FRENCH CHANNELS" tvg-logo="",M6
+#EXTVLCOPT:network-caching=1000
+https://tf1-hd.vercel.app/m6/playlist.m3u8
 #EXTINF:-1 group-title="FRENCH CHANNELS" tvg-logo="",6ter
 #EXTVLCOPT:network-caching=1000
 https://tf1-hd.vercel.app/6ter/playlist.m3u8
@@ -469,6 +472,8 @@ https://rtsdeux-redirect.vercel.app/playlist.m3u8
 https://tf1-redirect.vercel.app/live.m3u8
 #EXTINF:-1 group-title="FRENCH CHANNELS" tvg-logo="",arte fr dl
 https://artefr-redirect.vercel.app/playlist.m3u8
+#EXTINF:-1 group-title="FRENCH CHANNELS" tvg-logo=""tele novala
+https://d1qf1fnbo60xec.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-arjkqtr3hyot6/master.m3u8
 
 
 #################################### KIDS CHANNELS ####################################
@@ -522,8 +527,6 @@ https://jeem-redirect.vercel.app/playlist.m3u8
 https://d1wal6k3d7ssin.cloudfront.net/out/v1/ea91db0906c847a4931b46a9ec36e77b/index.m3u8
 #EXTINF:-1 group-title="KIDS CHANNELS" tvg-logo="",Baraem HD AR
 http://tornado-pro.com/live/alhomaidirashid@gmail.com/HOrashid1/12345.m3u8
-#EXTINF:-1 group-title="KIDS CHANNELS" tvg-logo="",TFO HD
-https://cdn.jwplayer.com/live/broadcast/L5shKNLm.m3u8
 #EXTINF:-1 group-title="KIDS CHANNELS" tvg-logo="",sat7kids
 https://svs.itworkscdn.net/sat7kidslive/sat7kids.smil/sat7kidspublish/sat7kids_source/chunks_dvr.m3u8
 #EXTINF:-1 group-title="KIDS CHANNELS" tvg-logo="",Kids Free
@@ -544,6 +547,18 @@ https://kikahls.akamaized.net/hls/live/2022690/livetvkika_ww/master.m3u8
 https://live-uae-next.spacetoongo.com/ST_MENA_NEXT/hls/r9p2hjipmw2kl.m3u8
 #EXTINF:-1 group-title="KIDS CHANNELS" tvg-logo="",tjkids1
 https://live.kwikmotion.com/smckidslive/tjkids1.smil/playlist.m3u8
+#EXTINF:-1 group-title="KIDS CHANNELS" tvg-logo="",gulli hd
+http://193.254.245.162:80/GULLI/index.m3u8
+#EXTINF:-1 group-title="KIDS CHANNELS" tvg-logo="",gulli fr
+http://193.254.245.162/GULLI/index.m3u8
+#EXTINF:-1 group-title="KIDS CHANNELS" tvg-logo="",BOOMERANG
+http://41.205.93.154/BOOMERANG/index.m3u8
+#EXTINF:-1 group-title="KIDS CHANNELS" tvg-logo="",TFO HD
+https://livecdn.use1-0004.jwplive.com/live/sites/ancjtigb/media/o9WzVuTG/live.isml/.mpd
+
+https://d3b73b34o7cvkq.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-gz2sgqzp076kf/adn.m3u8
+
+
 
 #################################### EDU ####################################
 #EXTINF:-1 group-title="EDUCATION" tvg-logo="",ENGLISH CLUB HD
@@ -552,6 +567,7 @@ http://cdn1.live-tv.od.ua:8081/mobileenglishclub/eclub-abr/eclub/720-p/playlist.
 https://dash2.antik.sk/live/test_ectv_hd_1200/playlist.m3u8
 #EXTINF:-1 group-title="EDUCATION" tvg-logo="",ENGLISH CLUB HD 3
 https://stream8.cinerama.uz/1442/tracks-v1a1/mono.m3u8
+
 
 
 
@@ -608,6 +624,13 @@ http://40.160.24.55/SMITHSONIAN/index.m3u8
 https://gpuserver5.tier1streams.com/SMITHSONIAN/index.m3u8
 #EXTINF:-1 group-title="DOCUMENTARY" tvg-logo="",rmc decouverte HD
 https://sis-global.prod.samsungtv.plus/v1/tvpprd/sc-a2n3fladtpjla.m3u8
+#EXTINF:-1 group-title="DOCUMENTARY" tvg-logo="",xpoled_mystery
+https://dwqz6akge0ila.cloudfront.net/v1/aenetworks_mysteriesxplored_1/samsungheadend_us/latest/main/hls/playlist.m3u8
+#EXTINF:-1 group-title="DOCUMENTARY" tvg-logo="",decouverte
+http://192.99.186.30/stream/68/index.m3u8
+#EXTINF:-1 group-title="DOCUMENTARY" tvg-logo="",RMC_Decouverte_FR
+https://d1dagx0hs2fkxs.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/pb-2p2o2x977e2oh/RMC_Decouverte_FR.m3u8
+
 #################################### US CHANNELS ####################################
 #EXTINF:-1 group-title="US CHANNELS" tvg-logo="",abc-news
 https://abc-news-dmd-streams-1.akamaized.net/out/v1/701126012d044971b3fa89406a440133/index_8.m3u8
@@ -1068,67 +1091,12 @@ https://d3k8wzt41aflvx.cloudfront.net/RAISA/Live.m3u8
 https://d3k8wzt41aflvx.cloudfront.net/INTERTV/Live.m3u8
 #EXTINF:-1 group-title="ITALIAN CHANNELS" tvg-logo="",MediasetEU
 https://d3k8wzt41aflvx.cloudfront.net/MediasetEU/Live.m3u8
+#EXTINF:-1 group-title="ITALIAN CHANNELS" tvg-logo="",rai1_tst
+http://41.223.30.230/RAI1/index.m3u8
+#EXTINF:-1 group-title="ITALIAN CHANNELS" tvg-logo="",rai1_uno
+http://102.129.186.182:81/rai1/index.m3u8
 
 
-#EXTINF:-1 group-title="ITALIAN CHANNELS" tvg-logo="",Canale 5
-http://213.3.8.156:4022/udp/224.100.2.2:1234
-#EXTINF:-1 group-title="ITALIAN CHANNELS" tvg-logo="",Italia 1
-http://213.3.8.156:4022/udp/224.100.2.3:1234
-#EXTINF:-1 group-title=""ITALIAN CHANNELS"" tvg-id="" tvg-logo="",Rai Gulp
-https://viamotionhsi.netplus.ch/live/eds/raigulp/browser-dash/raigulp.mpd
-#EXTINF:-1 group-title=""ITALIAN CHANNELS"" tvg-id="" tvg-logo="",Rai News
-https://viamotionhsi.netplus.ch/live/eds/rainews/browser-dash/rainews.mpd
-#EXTINF:-1 group-title=""ITALIAN CHANNELS"" tvg-id="" tvg-logo="",Rai 1
-https://viamotionhsi.netplus.ch/live/eds/rai1/browser-dash/rai1.mpd
-#EXTINF:-1 group-title=""ITALIAN CHANNELS"" tvg-id="" tvg-logo="",Rai 2
-https://viamotionhsi.netplus.ch/live/eds/rai2/browser-dash/rai2.mpd
-#EXTINF:-1 group-title="ITALIAN CHANNELS" tvg-id="" tvg-logo="",Rai 3
-https://viamotionhsi.netplus.ch/live/eds/rai3/browser-dash/rai3.mpd
-#EXTINF:-1 group-title="ITALIAN CHANNELS" tvg-id="" tvg-logo="",Canale 5
-https://viamotionhsi.netplus.ch/live/eds/canale5/browser-dash/canale5.mpd
-#EXTINF:-1 group-title="ITALIAN CHANNELS" tvg-id="" tvg-logo="",Channel 4
-https://viamotionhsi.netplus.ch/live/eds/channel4/browser-dash/channel4.mpd
-#EXTINF:-1 group-title="ITALIAN CHANNELS" tvg-id="" tvg-logo="",Rai Scuola
-https://viamotionhsi.netplus.ch/live/eds/raiscuola/browser-dash/raiscuola.mpd
-#EXTINF:-1 group-title="ITALIAN CHANNELS" tvg-id="" tvg-logo="",Rai Storia
-https://viamotionhsi.netplus.ch/live/eds/raistoria/browser-dash/raistoria.mpd
-#EXTINF:-1 group-title="ITALIAN CHANNELS" tvg-id="" tvg-logo="",Rete 4
-https://viamotionhsi.netplus.ch/live/eds/rete4/browser-dash/rete4.mpd
-#EXTINF:-1 group-title="ITALIAN CHANNELS" tvg-id="" tvg-logo="",Italia 1
-https://viamotionhsi.netplus.ch/live/eds/italia1/browser-dash/italia1.mpd
-#EXTINF:-1 group-title="ITALIAN CHANNELS" tvg-id="" tvg-logo="",LA7D
-https://viamotionhsi.netplus.ch/live/eds/la7d/browser-dash/la7d.mpd
-#EXTINF:-1 group-title="ITALIAN CHANNELS" tvg-id="" tvg-logo="",Nove
-https://viamotionhsi.netplus.ch/live/eds/nove/browser-dash/nove.mpd
-#EXTINF:-1 group-title="ITALIAN CHANNELS" tvg-id="" tvg-logo="",Video Italia
-https://viamotionhsi.netplus.ch/live/eds/videoitalia/browser-dash/videoitalia.mpd
-#EXTINF:-1 group-title="ITALIAN CHANNELS" tvg-id="" tvg-logo="",DMAX Italia
-https://viamotionhsi.netplus.ch/live/eds/dmaxitalia/browser-dash/dmaxitalia.mpd
-#EXTINF:-1 group-title="ITALIAN CHANNELS" tvg-id="" tvg-logo="",LA7
-https://viamotionhsi.netplus.ch/live/eds/la7/browser-dash/la7.mpd
-
-
-#################################### SWISS CHANNELS ####################################
-#EXTINF:-1 group-title="SWISS CHANNELS" tvg-logo="",RTS 1
-http://213.3.8.156:4022/udp/224.100.4.1:1234
-#EXTINF:-1 group-title="SWISS CHANNELS" tvg-logo="",RTS 2
-http://213.3.8.156:4022/udp/224.100.4.2:1234
-#EXTINF:-1 group-title="SWISS CHANNELS" tvg-logo="",SRF 1
-http://213.3.8.156:4022/udp/224.100.5.1:1234
-#EXTINF:-1 group-title="SWISS CHANNELS" tvg-logo="",SRF 2
-http://213.3.8.156:4022/udp/224.100.5.2:1234
-#EXTINF:-1 group-title="SWISS CHANNELS" tvg-logo="",RTS 1 HD
-http://213.3.8.156:4022/udp/224.100.4.1:1234
-#EXTINF:-1 group-title="SWISS CHANNELS" tvg-logo="",RTS 2 HD
-http://213.3.8.156:4022/udp/224.100.4.2:1234
-#EXTINF:-1 group-title="SWISS CHANNELS" tvg-logo="",SRF 1 HD
-http://213.3.8.156:4022/udp/224.100.5.1:1234
-#EXTINF:-1 group-title="SWISS CHANNELS" tvg-logo="",SRF Zwei HD
-http://213.3.8.156:4022/udp/224.100.5.2:1234
-#EXTINF:-1 group-title="SWISS CHANNELS" tvg-logo="",Swiss Jazz
-http://213.3.8.156:4022/udp/224.100.5.9:1234
-#EXTINF:-1 group-title="SWISS CHANNELS" tvg-logo="",Swiss Pop
-http://213.3.8.156:4022/udp/224.100.5.10:1234
 
 #################################### US MILITARY ####################################
 #EXTINF:-1 group-title="US MILITARY" tvg-logo="",AFN Family/Pulse
@@ -2067,6 +2035,12 @@ http://181.65.155.51:8000/play/a04s/index.m3u8
 #EXTINF:-1 group-title="Spain CHANNELS" tvg-logo="",ZOO MOO Star One
 #EXTVLCOPT:network-caching=1000
 http://181.65.155.51:8000/play/a03v/index.m3u8
+#EXTINF:-1 group-title="Spain CHANNELS" tvg-logo=""snt paraguy
+#EXTVLCOPT:network-caching=1000
+http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/1442.m3u8
+#EXTINF:-1 group-title="Spain CHANNELS" tvg-logo=""todo nevolas
+#EXTVLCOPT:network-caching=1000
+https://dtsszjrztq9ti.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-yshah5p4v45g1/ToDoNovelas_ES.m3u8
 
 
 
@@ -2096,11 +2070,6 @@ https://rtshd-redirect.vercel.app/bein8/playlist.m3u8
 https://rtshd-redirect.vercel.app/bein9/playlist.m3u8
 #EXTINF:-1 tvg-id="beINNews.qa" tvg-name="beIN Sports News" group-title="beIN Sports",beIN Sports News
 https://rtshd-redirect.vercel.app/beinnews/playlist.m3u8
-
-#EXTINF:-1 group-title="SPORTS channel" tvg-logo="",BEIN NEWS AR
-http://stream.cammonitorplus.net/1799/index.m3u8
-
-
 
 #EXTINF:-1 group-title="SPORTS CHANNELS" tvg-logo="",fifa world tv
 https://d2w9q46ikgrcwx.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-of5cbk3sav3w5/v1/sysdata_s_p_a_fifa_7/samsungheadend_us/latest/main/hls/playlist.m3u8
@@ -2196,3 +2165,5 @@ https://lfmhd.vedge.infomaniak.com/livecast/lfmhd/playlist.m3u8
 https://dash2.antik.sk/live/test_ectv_hd_1200/playlist.m3u8
 #EXTINF:-1,ir tv
 https://edge22.776740.ir.cdn.ir/hls2/tv3.m3u8
+#EXTINF:-1,1+1
+https://dash2.antik.sk/live/test_one_plus_one_int_tizen/playlist.m3u8
