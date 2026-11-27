@@ -1,4 +1,151 @@
 #EXTM3U
+#EXTM3U
+#EXTINF:-1 tvg-name="Ch_3" group-title="Working",gulli
+http://tv.streambox.fr/live/testlivestream/testlivestream/3.m3u8
+#EXTINF:-1 tvg-name="Ch_4" group-title="Working",rmc_life
+http://tv.streambox.fr/live/testlivestream/testlivestream/4.m3u8
+#EXTINF:-1 tvg-name="Ch_5" group-title="Working",TELETOON+
+http://tv.streambox.fr/live/testlivestream/testlivestream/5.m3u8
+#EXTINF:-1 tvg-name="Ch_7" group-title="Working",automoto
+http://tv.streambox.fr/live/testlivestream/testlivestream/7.m3u8
+#EXTINF:-1 tvg-name="Ch_8" group-title="Working",equipe
+http://tv.streambox.fr/live/testlivestream/testlivestream/8.m3u8
+#EXTINF:-1 tvg-name="Ch_9" group-title="Working",bfm tv
+http://tv.streambox.fr/live/testlivestream/testlivestream/9.m3u8
+#EXTINF:-1 tvg-name="Ch_13" group-title="Working",TMC
+http://tv.streambox.fr/live/testlivestream/testlivestream/13.m3u8
+#EXTINF:-1 tvg-name="Ch_15" group-title="Working",M6
+http://tv.streambox.fr/live/testlivestream/testlivestream/15.m3u8
+#EXTINF:-1 tvg-name="Ch_16" group-title="Working",TF1
+http://tv.streambox.fr/live/testlivestream/testlivestream/16.m3u8
+#EXTINF:-1 tvg-name="Ch_17" group-title="Working",TF1_SERIE
+http://tv.streambox.fr/live/testlivestream/testlivestream/17.m3u8
+#EXTINF:-1 tvg-name="Ch_18" group-title="Working",BEIN_4
+http://tv.streambox.fr/live/testlivestream/testlivestream/18.m3u8
+#EXTINF:-1 tvg-name="Ch_19" group-title="Working",BEIN_5
+http://tv.streambox.fr/live/testlivestream/testlivestream/19.m3u8
+#EXTINF:-1 tvg-name="Ch_22" group-title="Working",ARTE
+http://tv.streambox.fr/live/testlivestream/testlivestream/22.m3u8
+#EXTINF:-1 tvg-name="Ch_23" group-title="Working",W9
+http://tv.streambox.fr/live/testlivestream/testlivestream/23.m3u8
+#EXTINF:-1 tvg-name="Ch_24" group-title="Working",SPORT_360
+http://tv.streambox.fr/live/testlivestream/testlivestream/24.m3u8
+#EXTINF:-1 tvg-name="Ch_25" group-title="Working",RMC_SPORT
+http://tv.streambox.fr/live/testlivestream/testlivestream/25.m3u8
+#EXTINF:-1 tvg-name="Ch_27" group-title="Working",BEIN_2
+http://tv.streambox.fr/live/testlivestream/testlivestream/27.m3u8
+#EXTINF:-1 tvg-name="Ch_28" group-title="Working",BEIN3
+http://tv.streambox.fr/live/testlivestream/testlivestream/28.m3u8
+#EXTINF:-1 tvg-name="Ch_29" group-title="Working",IS+_FOOT
+http://tv.streambox.fr/live/testlivestream/testlivestream/29.m3u8
+#EXTINF:-1 tvg-name="Ch_31" group-title="Working",SPORT+
+http://tv.streambox.fr/live/testlivestream/testlivestream/31.m3u8
+#EXTINF:-1 tvg-name="Ch_32" group-title="Working",FOOT_+
+http://tv.streambox.fr/live/testlivestream/testlivestream/32.m3u8
+#EXTINF:-1 tvg-name="Ch_33" group-title="Working",TFX
+http://tv.streambox.fr/live/testlivestream/testlivestream/33.m3u8
+#EXTINF:-1 tvg-name="Ch_34" group-title="Working",FRANCE_3
+http://tv.streambox.fr/live/testlivestream/testlivestream/34.m3u8
+#EXTINF:-1 tvg-name="Ch_35" group-title="Working",ICI
+http://tv.streambox.fr/live/testlivestream/testlivestream/35.m3u8
+#EXTINF:-1 tvg-name="Ch_36" group-title="Working",OKOO
+http://tv.streambox.fr/live/testlivestream/testlivestream/36.m3u8
+#EXTINF:-1 tvg-name="Ch_37" group-title="Working",FRANCE_5
+http://tv.streambox.fr/live/testlivestream/testlivestream/37.m3u8
+#EXTINF:-1 tvg-name="Ch_40" group-title="Working",EUROSPORT
+http://tv.streambox.fr/live/testlivestream/testlivestream/40.m3u8
+#EXTINF:-1 tvg-name="Ch_41" group-title="Working",MOTO+
+http://tv.streambox.fr/live/testlivestream/testlivestream/41.m3u8
+#EXTINF:-1 tvg-name="Ch_42" group-title="Working",CANAL_+
+http://tv.streambox.fr/live/testlivestream/testlivestream/42.m3u8
+#EXTINF:-1 tvg-name="Ch_43" group-title="Working",Ch_43
+http://tv.streambox.fr/live/testlivestream/testlivestream/43.m3u8
+#EXTINF:-1 tvg-name="Ch_45" group-title="Working",Ch_45
+http://tv.streambox.fr/live/testlivestream/testlivestream/45.m3u8
+#EXTINF:-1 tvg-name="Ch_46" group-title="Working",Ch_46
+http://tv.streambox.fr/live/testlivestream/testlivestream/46.m3u8
+#EXTINF:-1 tvg-name="Ch_47" group-title="Working",Ch_47
+http://tv.streambox.fr/live/testlivestream/testlivestream/47.m3u8
+#EXTINF:-1 tvg-name="Ch_48" group-title="Working",Ch_48
+http://tv.streambox.fr/live/testlivestream/testlivestream/48.m3u8
+#EXTINF:-1 tvg-name="Ch_49" group-title="Working",Ch_49
+http://tv.streambox.fr/live/testlivestream/testlivestream/49.m3u8
+#EXTINF:-1 tvg-name="Ch_50" group-title="Working",Ch_50
+http://tv.streambox.fr/live/testlivestream/testlivestream/50.m3u8
+#EXTINF:-1 tvg-name="Ch_52" group-title="Working",LCI
+http://tv.streambox.fr/live/testlivestream/testlivestream/52.m3u8
+#EXTINF:-1 tvg-name="Ch_54" group-title="Working",CNEWS
+http://tv.streambox.fr/live/testlivestream/testlivestream/54.m3u8
+#EXTINF:-1 tvg-name="Ch_58" group-title="Working",EUROSPORT1
+http://tv.streambox.fr/live/testlivestream/testlivestream/58.m3u8
+#EXTINF:-1 tvg-name="Ch_60" group-title="Working",Ch_60
+http://tv.streambox.fr/live/testlivestream/testlivestream/60.m3u8
+#EXTINF:-1 tvg-name="Ch_66" group-title="Working",RMC_DECOUVERTE
+http://tv.streambox.fr/live/testlivestream/testlivestream/66.m3u8
+#EXTINF:-1 tvg-name="Ch_67" group-title="Working",6TER
+http://tv.streambox.fr/live/testlivestream/testlivestream/67.m3u8
+#EXTINF:-1 tvg-name="Ch_68" group-title="Working",CSTAR
+http://tv.streambox.fr/live/testlivestream/testlivestream/68.m3u8
+#EXTINF:-1 tvg-name="Ch_69" group-title="Working",MTV
+http://tv.streambox.fr/live/testlivestream/testlivestream/69.m3u8
+#EXTINF:-1 tvg-name="Ch_73" group-title="Working",RMC_STORY
+http://tv.streambox.fr/live/testlivestream/testlivestream/73.m3u8
+#EXTINF:-1 tvg-name="Ch_80" group-title="Working",LIGUE1
+http://tv.streambox.fr/live/testlivestream/testlivestream/80.m3u8
+#EXTINF:-1 tvg-name="Ch_81" group-title="Working",RTL9
+http://tv.streambox.fr/live/testlivestream/testlivestream/81.m3u8
+#EXTINF:-1 tvg-name="Ch_82" group-title="Working",TEVA
+http://tv.streambox.fr/live/testlivestream/testlivestream/82.m3u8
+#EXTINF:-1 tvg-name="Ch_83" group-title="Working",ChASSE&PECHE
+http://tv.streambox.fr/live/testlivestream/testlivestream/83.m3u8
+#EXTINF:-1 tvg-name="Ch_90" group-title="Working",MEZZO
+http://tv.streambox.fr/live/testlivestream/testlivestream/90.m3u8
+#EXTINF:-1 tvg-name="Ch_92" group-title="Working",NICK_JENIOR
+http://tv.streambox.fr/live/testlivestream/testlivestream/92.m3u8
+#EXTINF:-1 tvg-name="Ch_93" group-title="Working",PIWI+
+http://tv.streambox.fr/live/testlivestream/testlivestream/93.m3u8
+#EXTINF:-1 tvg-name="Ch_121" group-title="Working",SCI_FI
+http://tv.streambox.fr/live/testlivestream/testlivestream/121.m3u8
+#EXTINF:-1 tvg-name="Ch_122" group-title="Working",SAISONS
+http://tv.streambox.fr/live/testlivestream/testlivestream/122.m3u8
+#EXTINF:-1 tvg-name="Ch_124" group-title="Working",FRANCEINFO
+http://tv.streambox.fr/live/testlivestream/testlivestream/124.m3u8
+#EXTINF:-1 tvg-name="Ch_125" group-title="Working",T18
+http://tv.streambox.fr/live/testlivestream/testlivestream/125.m3u8
+#EXTINF:-1 tvg-name="Ch_127" group-title="Working",PUBLIC_SENAT
+http://tv.streambox.fr/live/testlivestream/testlivestream/127.m3u8
+#EXTINF:-1 tvg-name="Ch_134" group-title="Working",NOVO
+http://tv.streambox.fr/live/testlivestream/testlivestream/134.m3u8
+#EXTINF:-1 tvg-name="Ch_138" group-title="Working",TOUT_LHISTOIRE
+http://tv.streambox.fr/live/testlivestream/testlivestream/138.m3u8
+#EXTINF:-1 tvg-name="Ch_140" group-title="Working",SCIENCE&VIE
+http://tv.streambox.fr/live/testlivestream/testlivestream/140.m3u8
+#EXTINF:-1 tvg-name="Ch_143" group-title="Working",ANIMAUX
+http://tv.streambox.fr/live/testlivestream/testlivestream/143.m3u8
+#EXTINF:-1 tvg-name="Ch_144" group-title="Working",RMC_MYSTERE
+http://tv.streambox.fr/live/testlivestream/testlivestream/144.m3u8
+#EXTINF:-1 tvg-name="Ch_153" group-title="Working",RMC_MECANIC
+http://tv.streambox.fr/live/testlivestream/testlivestream/153.m3u8
+#EXTINF:-1 tvg-name="Ch_154" group-title="Working",RMC_WOW
+http://tv.streambox.fr/live/testlivestream/testlivestream/154.m3u8
+#EXTINF:-1 tvg-name="Ch_158" group-title="Working",DAZN_FORMULA
+http://tv.streambox.fr/live/testlivestream/testlivestream/158.m3u8
+#EXTINF:-1 tvg-name="Ch_159" group-title="Working",DAZN_4
+http://tv.streambox.fr/live/testlivestream/testlivestream/159.m3u8
+#EXTINF:-1 tvg-name="Ch_160" group-title="Working",M+
+http://tv.streambox.fr/live/testlivestream/testlivestream/160.m3u8
+#EXTINF:-1 tvg-name="Ch_170" group-title="Working",AUTOPLUS
+http://tv.streambox.fr/live/testlivestream/testlivestream/170.m3u8
+#EXTINF:-1 tvg-name="Ch_171" group-title="Working",USHUAIA_HD
+http://tv.streambox.fr/live/testlivestream/testlivestream/171.m3u8
+#EXTINF:-1 tvg-name="Ch_186" group-title="Working",Ch_186
+http://tv.streambox.fr/live/testlivestream/testlivestream/186.m3u8
+#EXTINF:-1 tvg-name="Ch_201" group-title="Working",NICKO
+http://tv.streambox.fr/live/testlivestream/testlivestream/201.m3u8
+#EXTINF:-1 tvg-name="Ch_211" group-title="Working",NICKTOON
+http://tv.streambox.fr/live/testlivestream/testlivestream/211.m3u8
+#EXTINF:-1 tvg-name="Ch_224" group-title="Working",HISTOIRE
+http://tv.streambox.fr/live/testlivestream/testlivestream/224.m3u8
 #EXTINF:-1 group-title="FRENCH CHANNELS" tvg-logo="",TF1
 #EXTVLCOPT:network-caching=1000
 http://185.178.185.253:9981/stream/channelid/1454788645?ticket=DD0C39BF9D9392797692925271F517EF20493917&profile=pass
@@ -1087,7 +1234,8 @@ https://live.kwikmotion.com/sharjahtvquranlive/shqurantv.smil/playlist.m3u8
 #EXTINF:-1 group-title="ARABIC CHANNELS" tvg-logo="",entv hd
 https://entv-redirect.vercel.app/playlist.m3u8
 
-
+#EXTINF:-1 tvg-id="AbuDhabi.ae" tvg-name="Abu Dhabi TV" group-title="UAE",Abu Dhabi TV
+https://rtshd-redirect.vercel.app/abudhabi/playlist.m3u8
 
 
 
@@ -1954,6 +2102,27 @@ https://andro.evrenesoglu57.click/checklist/androstreamlivetrt1.m3u8
 
 
 #################################### SPORTS CHANNELS ####################################
+#EXTINF:-1 tvg-id="beIN1.qa" tvg-name="beIN Sports 1" group-title="beIN Sports",beIN Sports 1
+https://rtshd-redirect.vercel.app/bein1/playlist.m3u8
+#EXTINF:-1 tvg-id="beIN2.qa" tvg-name="beIN Sports 2" group-title="beIN Sports",beIN Sports 2
+https://rtshd-redirect.vercel.app/bein2/playlist.m3u8
+#EXTINF:-1 tvg-id="beIN3.qa" tvg-name="beIN Sports 3" group-title="beIN Sports",beIN Sports 3
+https://rtshd-redirect.vercel.app/bein3/playlist.m3u8
+#EXTINF:-1 tvg-id="beIN4.qa" tvg-name="beIN Sports 4" group-title="beIN Sports",beIN Sports 4
+https://rtshd-redirect.vercel.app/bein4/playlist.m3u8
+#EXTINF:-1 tvg-id="beIN5.qa" tvg-name="beIN Sports 5" group-title="beIN Sports",beIN Sports 5
+https://rtshd-redirect.vercel.app/bein5/playlist.m3u8
+#EXTINF:-1 tvg-id="beIN6.qa" tvg-name="beIN Sports 6" group-title="beIN Sports",beIN Sports 6
+https://rtshd-redirect.vercel.app/bein6/playlist.m3u8
+#EXTINF:-1 tvg-id="beIN7.qa" tvg-name="beIN Sports 7" group-title="beIN Sports",beIN Sports 7
+https://rtshd-redirect.vercel.app/bein7/playlist.m3u8
+#EXTINF:-1 tvg-id="beIN8.qa" tvg-name="beIN Sports 8" group-title="beIN Sports",beIN Sports 8
+https://rtshd-redirect.vercel.app/bein8/playlist.m3u8
+#EXTINF:-1 tvg-id="beIN9.qa" tvg-name="beIN Sports 9" group-title="beIN Sports",beIN Sports 9
+https://rtshd-redirect.vercel.app/bein9/playlist.m3u8
+#EXTINF:-1 tvg-id="beINNews.qa" tvg-name="beIN Sports News" group-title="beIN Sports",beIN Sports News
+https://rtshd-redirect.vercel.app/beinnews/playlist.m3u8
+
 #EXTINF:-1 group-title="SPORTS channel" tvg-logo="",BEIN NEWS AR
 http://stream.cammonitorplus.net/1799/index.m3u8
 
@@ -2285,7 +2454,7 @@ https://edge11.vedge.infomaniak.com/livecast/ik:onefmhd/manifest.m3u8
 https://lfmhd.vedge.infomaniak.com/livecast/lfmhd/playlist.m3u8
 #EXTINF:-1,Unknown
 https://live-uae-next.spacetoongo.com/ST_MENA_NEXT/hls/r9p2hjipmw2kl.m3u8
-#EXTINF:-1,Unknown
+#EXTINF:-1,ENGLISH CLUB TV
 https://dash2.antik.sk/live/test_ectv_hd_1200/playlist.m3u8
 #EXTINF:-1,Unknown
 https://edge22.776740.ir.cdn.ir/hls2/tv3.m3u8
