@@ -474,7 +474,45 @@ https://tf1-redirect.vercel.app/live.m3u8
 https://artefr-redirect.vercel.app/playlist.m3u8
 #EXTINF:-1 group-title="FRENCH CHANNELS" tvg-logo=""tele novala
 https://d1qf1fnbo60xec.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-arjkqtr3hyot6/master.m3u8
-
+#EXTINF:-1 group-title="FRENCH CHANNELS" tvg-logo="",FR: Discovery
+#EXTVLCOPT:network-caching=1000
+http://192.99.186.30/stream/68/index.m3u8
+#EXTINF:-1 group-title="FRENCH CHANNELS" tvg-logo="",DISCOVERY INVESTIGATION
+#EXTVLCOPT:network-caching=1000
+http://192.99.186.30/stream/81/index.m3u8
+#EXTINF:-1 group-title="FRENCH CHANNELS" tvg-logo="",FRISSON TV
+#EXTVLCOPT:network-caching=1000
+http://192.99.186.30/stream/136/index.m3u8
+#EXTINF:-1 group-title="FRENCH CHANNELS" tvg-logo="",TELUS: CRAVE 1
+#EXTVLCOPT:network-caching=1000
+http://192.99.186.30/stream/153/index.m3u8
+#EXTINF:-1 group-title="FRENCH CHANNELS" tvg-logo="",TELUS: PLANETPLUS
+#EXTVLCOPT:network-caching=1000
+http://192.99.186.30/stream/185/index.m3u8
+#EXTINF:-1 group-title="FRENCH CHANNELS" tvg-logo="",TELUS: TV5
+#EXTVLCOPT:network-caching=1000
+http://192.99.186.30/stream/192/index.m3u8
+#EXTINF:-1 group-title="FRENCH CHANNELS" tvg-logo="",TELUS: CRAVE2
+#EXTVLCOPT:network-caching=1000
+http://192.99.186.30/stream/231/index.m3u8
+#EXTINF:-1 group-title="FRENCH CHANNELS" tvg-logo="",TELUS: CRAVE3
+#EXTVLCOPT:network-caching=1000
+http://192.99.186.30/stream/232/index.m3u8
+#EXTINF:-1 group-title="FRENCH CHANNELS" tvg-logo="",TVA RIMOUSKI
+#EXTVLCOPT:network-caching=1000
+http://192.99.186.30/stream/236/index.m3u8
+#EXTINF:-1 group-title="FRENCH CHANNELS" tvg-logo="",SYFY
+#EXTVLCOPT:network-caching=1000
+http://192.99.186.30/stream/250/index.m3u8
+#EXTINF:-1 group-title="FRENCH CHANNELS" tvg-logo="",13eRue
+#EXTVLCOPT:network-caching=1000
+http://192.99.186.30/stream/251/index.m3u8
+#EXTINF:-1 group-title="FRENCH CHANNELS" tvg-logo="",TFO
+#EXTVLCOPT:network-caching=1000
+http://192.99.186.30/stream/277/index.m3u8
+#EXTINF:-1 group-title="FRENCH CHANNELS" tvg-logo="",SEASON
+#EXTVLCOPT:network-caching=1000
+http://192.99.186.30/stream/279/index.m3u8
 
 #################################### KIDS CHANNELS ####################################
 #EXTINF:-1 group-title="KIDS CHANNELS" tvg-logo="",TVO Kids
