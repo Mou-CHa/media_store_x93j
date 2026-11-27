@@ -672,16 +672,6 @@ https://d1dagx0hs2fkxs.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68
 #################################### US CHANNELS ####################################
 #EXTINF:-1 group-title="US CHANNELS" tvg-logo="",abc-news
 https://abc-news-dmd-streams-1.akamaized.net/out/v1/701126012d044971b3fa89406a440133/index_8.m3u8
-#EXTINF:-1 group-title="US CHANNELS" tvg-logo="",smith
-https://smith-redirect.vercel.app/playlist.m3u8
-#EXTINF:-1 group-title="US CHANNELS" tvg-logo="",cmt
-https://cmt-redirect.mooshaa.workers.dev/playlist.m3u8
-#EXTINF:-1 group-title="US CHANNELS" tvg-logo="",cbbc
-https://cbbc-redirect.vercel.app/playlist.m3u8
-#EXTINF:-1 group-title="US CHANNELS" tvg-logo="",bbc1
-https://bbc1-redirect.vercel.app/playlist.m3u8
-
-
 https://bbc1-redirect.vercel.app/playlist.m3u8
 #EXTINF:-1 group-title="US CHANNELS" tvg-logo="",hallmark
 http://4.30.180.36:8420/hallmark/index.m3u8?token=test
@@ -765,40 +755,14 @@ http://4.30.180.36:8420/discovery/index.m3u8?token=test
 http://4.30.180.36:8420/cartoon/index.m3u8?token=test
 #EXTINF:-1 group-title="US CHANNELS" tvg-logo="",vh1
 http://4.30.180.36:8420/vh1/index.m3u8?token=test
-#EXTINF:-1 group-title="US CHANNELS" tvg-logo="",mezzo
-http://185.98.209.11:81/mezzo/index.m3u8?token=test
-#EXTINF:-1 group-title="US CHANNELS" tvg-logo="",showtime women
-http://40.160.24.55/SHOWTIME_WOMEN/index.m3u8
-#EXTINF:-1 group-title="US CHANNELS" tvg-logo="",hallmark
-http://40.160.24.53/HALLMARK/index.m3u8
-#EXTINF:-1 group-title="US CHANNELS" tvg-logo="",hallmark movies & mysteries
-http://40.160.24.53/HALLMARK_MOVIES_AND_MYSTERIES/index.m3u8
-#EXTINF:-1 group-title="US CHANNELS" tvg-logo="",insp
-http://40.160.24.53/INSP/index.m3u8
 #EXTINF:-1 group-title="US CHANNELS" tvg-logo="",lifetime
 http://45.190.13.8/Lifetime/index.m3u8
 #EXTINF:-1 group-title="US CHANNELS" tvg-logo="",lifetime
 http://190.121.140.222:8081/LIFETIME/index.m3u8
-#EXTINF:-1 group-title="US CHANNELS" tvg-logo="",lifetime real women
-http://40.160.24.58/LIFETIME_REAL_WOMEN/index.m3u8
+
 #EXTINF:-1 group-title="US CHANNELS" tvg-logo="",xumo
 https://dbrb49pjoymg4.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-ams-aws/master.m3u8?ads.xumo_channelId=99991709
-#EXTINF:-1 group-title="US CHANNELS" tvg-logo="",start tv
-https://gpuserver5.tier1streams.com/START_TV/index.m3u8
 
-
-#EXTINF:-1 group-title="US CHANNELS" tvg-logo="",USA NETWORK
-http://143.244.60.30/USA_NETWORK/index.m3u8
-#EXTINF:-1 group-title="US CHANNELS" tvg-logo="",ABC HD
-http://143.244.60.30/ABC/index.m3u8
-#EXTINF:-1 group-title="US CHANNELS" tvg-logo="",C-SPAN
-http://143.244.60.30/C-SPAN/index.m3u8
-#EXTINF:-1 group-title="US CHANNELS" tvg-logo="",HALLMARK CHANNEL
-http://143.244.60.30/HALLMARK_CHANNEL/index.m3u8
-#EXTINF:-1 group-title="US CHANNELS" tvg-logo="",HALLMARK DRAMA
-http://143.244.60.30/HALLMARK_DRAMA/index.m3u8
-#EXTINF:-1 group-title="US CHANNELS" tvg-logo="",HALLMARK MOVIES MYSTERIES
-http://143.244.60.30/HALLMARK_MOVIES_MYSTERIES/index.m3u8
 #EXTINF:-1 group-title="US CHANNELS" tvg-logo="",by life time
 http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/63335b193583440007c859fb/master.m3u8?appName=web&appVersion=unknown&clientTime=0&deviceDNT=0&deviceId=6c2a02e2-30d3-11ef-9cf5-e9ddff8ff496&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&serverSideAds=false&sid=c32f13eb-8395-4e23-87b8-0bd6e7d05f16
 #EXTINF:-1 group-title="US CHANNELS" tvg-logo="",moviesphere-amgi
@@ -812,286 +776,14 @@ https://mytimemoviefrance-rakuten.amagi.tv/playlist.m3u8
 #EXTINF:-1 group-title="US CHANNELS" tvg-logo="",my time 
 https://mytime-tcl.amagi.tv/playlist.m3u8
 #EXTINF:-1 group-title="US CHANNELS" tvg-logo="",my time  Au
-ttps://appletree-mytimeau-samsung.amagi.tv/playlist.m3u8
-#EXTINF:-1 group-title="US CHANNELS" tvg-logo="",Ocean tv
-https://5dcabf026b188.streamlock.net/OceansTV/livestream/playlist.m3u8
-#EXTINF:-1 group-title="US CHANNELS" tvg-logo="",BBC America 
-http://40.160.24.52/BBC_AMERICA/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 group-title="US CHANNELS" tvg-logo="",Discover Film
-https://discoverfilm-discoverfilm-1-nl.samsung.wurl.tv/playlist.m3u8
+https://appletree-mytimeau-samsung.amagi.tv/playlist.m3u8
 #EXTINF:-1 group-title="US CHANNELS" tvg-logo="",cpac-ca
 https://cpac-ca-live.cdn.vustreams.com/groupa/live/f9809cea-1e07-47cd-a94d-2ddd3e1351db/live.isml/live-video_track.m3u8
-https://fl1.moveonjoy.com/FL_PANAMA_CITY_ABC/mpegts
 #EXTINF:-1 group-title="US CHANNELS" tvg-logo="",pbsusa-antiroad
 https://amg00953-pbsusa-antiroadshow-xumo-x6ud5.amagi.tv/playlist.m3u8
 #EXTINF:-1 group-title="US CHANNELS" tvg-logo="",bbc serie
 https://amg00793-amg00793c40-rakuten-es-5444.playouts.now.amagi.tv/playlist.m3u8
-#EXTINF:-1 group-title="US CHANNELS" tvg-logo="",USA | A&E
-http://206.212.244.63/1/index.m3u8
-#EXTINF:-1 group-title="US CHANNELS" tvg-logo="",USA | ABC NEWS LIVE
-http://206.212.244.63/2/index.m3u8
-#EXTINF:-1 group-title="US CHANNELS" tvg-logo="",USA | ACCUWEATHER
-http://206.212.244.63/3/index.m3u8
-#EXTINF:-1 group-title="US CHANNELS" tvg-logo="",USA | AMERICAN HEROES CHANNEL - AHC
-http://206.212.244.63/6/index.m3u8
-#EXTINF:-1 group-title="US CHANNELS" tvg-logo="",USA | ANTENNA
-http://206.212.244.63/9/index.m3u8
-#EXTINF:-1 group-title="US CHANNELS" tvg-logo="",USA | ASPIRE
-http://206.212.244.63/10/index.m3u8
-#EXTINF:-1 group-title="US CHANNELS" tvg-logo="",USA | AWE
-http://206.212.244.63/11/index.m3u8
-#EXTINF:-1 group-title="US CHANNELS" tvg-logo="",USA | AXS TV
-http://206.212.244.63/12/index.m3u8
-#EXTINF:-1 group-title="US CHANNELS" tvg-logo="",USA | BBC AMERICA
-http://206.212.244.63/13/index.m3u8
-#EXTINF:-1 group-title="US CHANNELS" tvg-logo="",USA | BBC WORLD NEWS
-http://206.212.244.63/14/index.m3u8
-#EXTINF:-1 group-title="US CHANNELS" tvg-logo="",USA | BET (WEST)
-http://206.212.244.63/16/index.m3u8
-#EXTINF:-1 group-title="US CHANNELS" tvg-logo="",USA | BET GOSPEL
-http://206.212.244.63/17/index.m3u8
-#EXTINF:-1 group-title="US CHANNELS" tvg-logo="",USA | BET HER (WEST)
-http://206.212.244.63/19/index.m3u8
-#EXTINF:-1 group-title="US CHANNELS" tvg-logo="",USA | BET JAMS
-http://206.212.244.63/20/index.m3u8
-#EXTINF:-1 group-title="US CHANNELS" tvg-logo="",USA | BET SOUL
-http://206.212.244.63/21/index.m3u8
-#EXTINF:-1 group-title="US CHANNELS" tvg-logo="",USA | BLOOMBERG
-http://206.212.244.63/22/index.m3u8
-#EXTINF:-1 group-title="US CHANNELS" tvg-logo="",USA | BOUNCE TV
-http://206.212.244.63/23/index.m3u8
-#EXTINF:-1 group-title="US CHANNELS" tvg-logo="",USA | BRAVO (WEST)
-http://206.212.244.63/26/index.m3u8
-#EXTINF:-1 group-title="US CHANNELS" tvg-logo="",USA | BUZZER
-http://206.212.244.63/27/index.m3u8
-#EXTINF:-1 group-title="US CHANNELS" tvg-logo="",USA | BYU TV
-http://206.212.244.63/28/index.m3u8
-#EXTINF:-1 group-title="US CHANNELS" tvg-logo="",USA | CBS - NEW YORK
-http://206.212.244.63/32/index.m3u8
-#EXTINF:-1 group-title="US CHANNELS" tvg-logo="",USA | CBS 10 - LAFAYETTE
-http://206.212.244.63/33/index.m3u8
-#EXTINF:-1 group-title="US CHANNELS" tvg-logo="",USA | CHARGE!
-http://206.212.244.63/34/index.m3u8
-#EXTINF:-1 group-title="US CHANNELS" tvg-logo="",USA | CHEDDAR NEWS
-http://206.212.244.63/35/index.m3u8
-#EXTINF:-1 group-title="US CHANNELS" tvg-logo="",USA | CIRCLE
-http://206.212.244.63/37/index.m3u8
-#EXTINF:-1 group-title="US CHANNELS" tvg-logo="",USA | CLEO TV
-http://206.212.244.63/38/index.m3u8
-#EXTINF:-1 group-title="US CHANNELS" tvg-logo="",USA | CMT (EAST)
-http://206.212.244.63/39/index.m3u8
-#EXTINF:-1 group-title="US CHANNELS" tvg-logo="",USA | CNBC
-http://206.212.244.63/41/index.m3u8
-#EXTINF:-1 group-title="US CHANNELS" tvg-logo="",USA | CNBC WORLD
-http://206.212.244.63/42/index.m3u8
-#EXTINF:-1 group-title="US CHANNELS" tvg-logo="",USA | CNN
-http://206.212.244.63/43/index.m3u8
-#EXTINF:-1 group-title="US CHANNELS" tvg-logo="",USA | COMEDY CENTRAL (EAST)
-http://206.212.244.63/44/index.m3u8
-#EXTINF:-1 group-title="US CHANNELS" tvg-logo="",USA | COMET
-http://206.212.244.63/46/index.m3u8
-#EXTINF:-1 group-title="US CHANNELS" tvg-logo="",USA | COOKING CHANNEL
-http://206.212.244.63/47/index.m3u8
-#EXTINF:-1 group-title="US CHANNELS" tvg-logo="",USA | COZI TV
-http://206.212.244.63/49/index.m3u8
-#EXTINF:-1 group-title="US CHANNELS" tvg-logo="",USA | DESTINATION AMERICA
-http://206.212.244.63/50/index.m3u8
-#EXTINF:-1 group-title="US CHANNELS" tvg-logo="",USA | DISCOVERY SCIENCE
-http://206.212.244.63/55/index.m3u8
-#EXTINF:-1 group-title="US CHANNELS" tvg-logo="",USA | DOG TV
-http://206.212.244.63/56/index.m3u8
-#EXTINF:-1 group-title="US CHANNELS" tvg-logo="",USA | ESPN
-http://206.212.244.63/59/index.m3u8
-#EXTINF:-1 group-title="US CHANNELS" tvg-logo="",USA | FETV
-http://206.212.244.63/60/index.m3u8
-#EXTINF:-1 group-title="US CHANNELS" tvg-logo="",USA | FOOD NETWORK (EAST)
-http://206.212.244.63/61/index.m3u8
-#EXTINF:-1 group-title="US CHANNELS" tvg-logo="",USA | FOX - LOS ANGELES
-http://206.212.244.63/63/index.m3u8
-#EXTINF:-1 group-title="US CHANNELS" tvg-logo="",USA | FOX - NEW YORK
-http://206.212.244.63/64/index.m3u8
-#EXTINF:-1 group-title="US CHANNELS" tvg-logo="",USA | FOX 15 - LAFAYETTE
-http://206.212.244.63/65/index.m3u8
-#EXTINF:-1 group-title="US CHANNELS" tvg-logo="",USA | FOX BUSINESS
-http://206.212.244.63/66/index.m3u8
-#EXTINF:-1 group-title="US CHANNELS" tvg-logo="",USA | FOX NEWS
-http://206.212.244.63/67/index.m3u8
-#EXTINF:-1 group-title="US CHANNELS" tvg-logo="",USA | FOX WEATHER
-http://206.212.244.63/68/index.m3u8
-#EXTINF:-1 group-title="US CHANNELS" tvg-logo="",USA | FREEFORM (EAST)
-http://206.212.244.63/69/index.m3u8
-#EXTINF:-1 group-title="US CHANNELS" tvg-logo="",USA | FREEFORM (WEST)
-http://206.212.244.63/70/index.m3u8
-#EXTINF:-1 group-title="US CHANNELS" tvg-logo="",USA | FUEL TV
-http://206.212.244.63/71/index.m3u8
-#EXTINF:-1 group-title="US CHANNELS" tvg-logo="",USA | FUSE
-http://206.212.244.63/72/index.m3u8
-#EXTINF:-1 group-title="US CHANNELS" tvg-logo="",USA | FYI
-http://206.212.244.63/78/index.m3u8
-#EXTINF:-1 group-title="US CHANNELS" tvg-logo="",USA | GET TV
-http://206.212.244.63/80/index.m3u8
-#EXTINF:-1 group-title="US CHANNELS" tvg-logo="",USA | GREAT AMERICAN FAMILY
-http://206.212.244.63/81/index.m3u8
-#EXTINF:-1 group-title="US CHANNELS" tvg-logo="",USA | GREAT AMERICAN LIVING
-http://206.212.244.63/82/index.m3u8
-#EXTINF:-1 group-title="US CHANNELS" tvg-logo="",USA | GRIT
-http://206.212.244.63/83/index.m3u8
-#EXTINF:-1 group-title="US CHANNELS" tvg-logo="",USA | HALLMARK CHANNEL
-http://206.212.244.63/84/index.m3u8
-#EXTINF:-1 group-title="US CHANNELS" tvg-logo="",USA | HALLMARK FAMILY
-http://206.212.244.63/85/index.m3u8
-#EXTINF:-1 group-title="US CHANNELS" tvg-logo="",USA | HALLMARK MYSTERY
-http://206.212.244.63/86/index.m3u8
-#EXTINF:-1 group-title="US CHANNELS" tvg-logo="",USA | Haunt TV
-http://206.212.244.63/87/index.m3u8
-#EXTINF:-1 group-title="US CHANNELS" tvg-logo="",USA | HEROES & ICONS
-http://206.212.244.63/88/index.m3u8
-#EXTINF:-1 group-title="US CHANNELS" tvg-logo="",USA | HGTV (EAST)
-http://206.212.244.63/89/index.m3u8
-#EXTINF:-1 group-title="US CHANNELS" tvg-logo="",USA | HLN
-http://206.212.244.63/92/index.m3u8
-#EXTINF:-1 group-title="US CHANNELS" tvg-logo="",USA | INSP
-http://206.212.244.63/95/index.m3u8
-#EXTINF:-1 group-title="US CHANNELS" tvg-logo="",USA | ION TV
-http://206.212.244.63/99/index.m3u8
-#EXTINF:-1 group-title="US CHANNELS" tvg-logo="",USA | JUSTICE CENTRAL
-http://206.212.244.63/100/index.m3u8
-#EXTINF:-1 group-title="US CHANNELS" tvg-logo="",USA | LAFF TV
-http://206.212.244.63/101/index.m3u8
-#EXTINF:-1 group-title="US CHANNELS" tvg-logo="",USA | LAW & CRIME
-http://206.212.244.63/102/index.m3u8
-#EXTINF:-1 group-title="US CHANNELS" tvg-logo="",USA | LIFETIME
-http://206.212.244.63/103/index.m3u8
-#EXTINF:-1 group-title="US CHANNELS" tvg-logo="",USA | MAGNOLIA NETWORK
-http://206.212.244.63/107/index.m3u8
-#EXTINF:-1 group-title="US CHANNELS" tvg-logo="",USA | ME TV
-http://206.212.244.63/108/index.m3u8
-#EXTINF:-1 group-title="US CHANNELS" tvg-logo="",USA | METV
-http://206.212.244.63/110/index.m3u8
-#EXTINF:-1 group-title="US CHANNELS" tvg-logo="",USA | METV PLUS
-http://206.212.244.63/111/index.m3u8
-#EXTINF:-1 group-title="US CHANNELS" tvg-logo="",USA | MeTV Toons
-http://206.212.244.63/112/index.m3u8
-#EXTINF:-1 group-title="US CHANNELS" tvg-logo="",USA | MOTORTREND
-http://206.212.244.63/113/index.m3u8
-#EXTINF:-1 group-title="US CHANNELS" tvg-logo="",USA | MSNBC
-http://206.212.244.63/114/index.m3u8
-#EXTINF:-1 group-title="US CHANNELS" tvg-logo="",USA | MTV
-http://206.212.244.63/115/index.m3u8
-#EXTINF:-1 group-title="US CHANNELS" tvg-logo="",USA | MTV 2
-http://206.212.244.63/116/index.m3u8
-#EXTINF:-1 group-title="US CHANNELS" tvg-logo="",USA | MTV CLASSIC
-http://206.212.244.63/117/index.m3u8
-#EXTINF:-1 group-title="US CHANNELS" tvg-logo="",USA | MTV LIVE
-http://206.212.244.63/118/index.m3u8
-#EXTINF:-1 group-title="US CHANNELS" tvg-logo="",USA | MTV U
-http://206.212.244.63/119/index.m3u8
-#EXTINF:-1 group-title="US CHANNELS" tvg-logo="",USA | NAT GEO (WEST)
-http://206.212.244.63/122/index.m3u8
-#EXTINF:-1 group-title="US CHANNELS" tvg-logo="",USA | NAT GEO WILD
-http://206.212.244.63/123/index.m3u8
-#EXTINF:-1 group-title="US CHANNELS" tvg-logo="",USA | NBC - NEW YORK
-http://206.212.244.63/125/index.m3u8
-#EXTINF:-1 group-title="US CHANNELS" tvg-logo="",USA | NBC News NOW
-http://206.212.244.63/127/index.m3u8
-#EXTINF:-1 group-title="US CHANNELS" tvg-logo="",USA | NEWSMAX
-http://206.212.244.63/128/index.m3u8
-#EXTINF:-1 group-title="US CHANNELS" tvg-logo="",USA | NEWSNATION
-http://206.212.244.63/129/index.m3u8
-#EXTINF:-1 group-title="US CHANNELS" tvg-logo="",USA | ONE AMERICA NETWORK
-http://206.212.244.63/131/index.m3u8
-#EXTINF:-1 group-title="US CHANNELS" tvg-logo="",USA | OUTDOOR CHANNEL
-http://206.212.244.63/132/index.m3u8
-#EXTINF:-1 group-title="US CHANNELS" tvg-logo="",USA | OUTSIDE TV
-http://206.212.244.63/133/index.m3u8
-#EXTINF:-1 group-title="US CHANNELS" tvg-logo="",USA | OVATION
-http://206.212.244.63/134/index.m3u8
-#EXTINF:-1 group-title="US CHANNELS" tvg-logo="",USA | OWN - OPRAH WINFREY NETWORK
-http://206.212.244.63/135/index.m3u8
-#EXTINF:-1 group-title="US CHANNELS" tvg-logo="",USA | OXYGEN TRUE CRIME
-http://206.212.244.63/136/index.m3u8
-#EXTINF:-1 group-title="US CHANNELS" tvg-logo="",USA | PARAMOUNT NETWORK
-http://206.212.244.63/137/index.m3u8
-#EXTINF:-1 group-title="US CHANNELS" tvg-logo="",USA | TASTEMADE
-http://206.212.244.63/153/index.m3u8
-#EXTINF:-1 group-title="US CHANNELS" tvg-logo="",USA | POP TV
-http://206.212.244.63/139/index.m3u8
-#EXTINF:-1 group-title="US CHANNELS" tvg-logo="",USA | PURSUIT CHANNEL
-http://206.212.244.63/140/index.m3u8
-#EXTINF:-1 group-title="US CHANNELS" tvg-logo="",USA | QVC
-http://206.212.244.63/141/index.m3u8
-#EXTINF:-1 group-title="US CHANNELS" tvg-logo="",USA | QVC 2
-http://206.212.244.63/142/index.m3u8
-#EXTINF:-1 group-title="US CHANNELS" tvg-logo="",USA | QVC 3
-http://206.212.244.63/143/index.m3u8
-#EXTINF:-1 group-title="US CHANNELS" tvg-logo="",USA | REELZ
-http://206.212.244.63/144/index.m3u8
-#EXTINF:-1 group-title="US CHANNELS" tvg-logo="",USA | REVOLT
-http://206.212.244.63/145/index.m3u8
-#EXTINF:-1 group-title="US CHANNELS" tvg-logo="",USA | RFD-TV
-http://206.212.244.63/146/index.m3u8
-#EXTINF:-1 group-title="US CHANNELS" tvg-logo="",USA | SCARES BY SHUDDER
-http://206.212.244.63/147/index.m3u8
-#EXTINF:-1 group-title="US CHANNELS" tvg-logo="",USA | SMITHSONIAN CHANNEL
-http://206.212.244.63/148/index.m3u8
-#EXTINF:-1 group-title="US CHANNELS" tvg-logo="",USA | START TV
-http://206.212.244.63/150/index.m3u8
-#EXTINF:-1 group-title="US CHANNELS" tvg-logo="",USA | SUNDANCE
-http://206.212.244.63/151/index.m3u8
-#EXTINF:-1 group-title="US CHANNELS" tvg-logo="",USA | SYFY
-http://206.212.244.63/152/index.m3u8
-#EXTINF:-1 group-title="US CHANNELS" tvg-logo="",USA | TBS
-http://206.212.244.63/154/index.m3u8
-#EXTINF:-1 group-title="US CHANNELS" tvg-logo="",USA | THE COWBOY CHANNEL
-http://206.212.244.63/155/index.m3u8
-#EXTINF:-1 group-title="US CHANNELS" tvg-logo="",USA | THE GRIO (BNC)
-http://206.212.244.63/156/index.m3u8
-#EXTINF:-1 group-title="US CHANNELS" tvg-logo="",USA | THE WORD NETWORK
-http://206.212.244.63/158/index.m3u8
-#EXTINF:-1 group-title="US CHANNELS" tvg-logo="",USA | TLC (EAST)
-http://206.212.244.63/159/index.m3u8
-#EXTINF:-1 group-title="US CHANNELS" tvg-logo="",USA | TNT
-http://206.212.244.63/161/index.m3u8
-#EXTINF:-1 group-title="US CHANNELS" tvg-logo="",USA | TRAVEL CHANNEL
-http://206.212.244.63/162/index.m3u8
-#EXTINF:-1 group-title="US CHANNELS" tvg-logo="",USA | TruTV
-http://206.212.244.63/163/index.m3u8
-#EXTINF:-1 group-title="US CHANNELS" tvg-logo="",USA | TV LAND (EAST)
-http://206.212.244.63/164/index.m3u8
-#EXTINF:-1 group-title="US CHANNELS" tvg-logo="",USA | TV ONE
-http://206.212.244.63/166/index.m3u8
-#EXTINF:-1 group-title="US CHANNELS" tvg-logo="",USA | USA NETWORK
-http://206.212.244.63/168/index.m3u8
-#EXTINF:-1 group-title="US CHANNELS" tvg-logo="",USA | VH1
-http://206.212.244.63/169/index.m3u8
-#EXTINF:-1 group-title="US CHANNELS" tvg-logo="",USA | VICE
-http://206.212.244.63/170/index.m3u8
-#EXTINF:-1 group-title="US CHANNELS" tvg-logo="",USA | WE TV
-http://206.212.244.63/172/index.m3u8
-#EXTINF:-1 group-title="US CHANNELS" tvg-logo="",US DOC: NFL Network
-http://206.212.244.63/196/index.m3u8
-#EXTINF:-1 group-title="US CHANNELS" tvg-logo="",USA Baby First
-http://206.212.244.63/639/index.m3u8
-#EXTINF:-1 group-title="US CHANNELS" tvg-logo="",USA Baby TV
-http://206.212.244.63/641/index.m3u8
-#EXTINF:-1 group-title="US CHANNELS" tvg-logo="",USA BOOMERANG
-http://206.212.244.63/642/index.m3u8
-#EXTINF:-1 group-title="US CHANNELS" tvg-logo="",USA Cartoon Network UHD
-http://206.212.244.63/646/index.m3u8
-#EXTINF:-1 group-title="US CHANNELS" tvg-logo="",USA Disney Channel East UHD
-http://206.212.244.63/650/index.m3u8
-#EXTINF:-1 group-title="US CHANNELS" tvg-logo="",USA Disney Junior West
-http://206.212.244.63/655/index.m3u8
-#EXTINF:-1 group-title="US CHANNELS" tvg-logo="",USA Nickelodeon UHD
-http://206.212.244.63/666/index.m3u8
-#EXTINF:-1 group-title="US CHANNELS" tvg-logo="",USA PBS Kids
-http://206.212.244.63/669/index.m3u8
-#EXTINF:-1 group-title="US CHANNELS" tvg-logo="",Ch_672 [HTTP 200]
-http://206.212.244.63/672/index.m3u8
-#EXTINF:-1 group-title="US CHANNELS" tvg-logo="",USA | ACCUWEATHER
-http://206.212.244.63/674/index.m3u8
-#EXTINF:-1 group-title="US CHANNELS" tvg-logo="",USA | NEWSNATION
-http://206.212.244.63/712/index.m3u8
+
 #EXTINF:-1 group-title="US CHANNELS" tvg-logo="",USA | ENT_Family_es
 https://cdn.global.elektamedia.com/live/c7eds/ENT_Family/SA_LIVE_hls_enc/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1 group-title="US CHANNELS" tvg-logo="",USA | tv en
