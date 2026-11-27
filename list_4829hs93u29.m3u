@@ -1,179 +1,267 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="tf1" group-title="France",TF1
+#EXTINF:-1 group-title="FRENCH CHANNELS" tvg-logo="",TF1
+#EXTVLCOPT:network-caching=1000
 https://tf1-hd.vercel.app/tf1/playlist.m3u8
-#EXTINF:-1 tvg-id="france2" group-title="France",France 2
+#EXTINF:-1 group-title="FRENCH CHANNELS" tvg-logo="",France 2
+#EXTVLCOPT:network-caching=1000
 https://tf1-hd.vercel.app/france2/playlist.m3u8
-#EXTINF:-1 tvg-id="france3" group-title="France",France 3
+#EXTINF:-1 group-title="FRENCH CHANNELS" tvg-logo="",France 3
+#EXTVLCOPT:network-caching=1000
 https://tf1-hd.vercel.app/france3/playlist.m3u8
-#EXTINF:-1 tvg-id="france4" group-title="France",France 4
+#EXTINF:-1 group-title="FRENCH CHANNELS" tvg-logo="",France 4
+#EXTVLCOPT:network-caching=1000
 https://tf1-hd.vercel.app/france4/playlist.m3u8
-#EXTINF:-1 tvg-id="france5" group-title="France",France 5
+#EXTINF:-1 group-title="FRENCH CHANNELS" tvg-logo="",France 5
+#EXTVLCOPT:network-caching=1000
 https://tf1-hd.vercel.app/france5/playlist.m3u8
-#EXTINF:-1 tvg-id="tf1series" group-title="France",TF1 Séries Films
+#EXTINF:-1 group-title="FRENCH CHANNELS" tvg-logo="",TF1 Séries Films
+#EXTVLCOPT:network-caching=1000
 https://tf1-hd.vercel.app/tf1series/playlist.m3u8
-#EXTINF:-1 tvg-id="tmc" group-title="France",TMC
+#EXTINF:-1 group-title="FRENCH CHANNELS" tvg-logo="",TMC
+#EXTVLCOPT:network-caching=1000
 https://tf1-hd.vercel.app/tmc/playlist.m3u8
-#EXTINF:-1 tvg-id="tfx" group-title="France",TFX
+#EXTINF:-1 group-title="FRENCH CHANNELS" tvg-logo="",TFX
+#EXTVLCOPT:network-caching=1000
 https://tf1-hd.vercel.app/tfx/playlist.m3u8
-#EXTINF:-1 tvg-id="arte" group-title="France",Arte
+#EXTINF:-1 group-title="FRENCH CHANNELS" tvg-logo="",Arte
+#EXTVLCOPT:network-caching=1000
 https://tf1-hd.vercel.app/arte/playlist.m3u8
-#EXTINF:-1 tvg-id="6ter" group-title="France",6ter
+#EXTINF:-1 group-title="FRENCH CHANNELS" tvg-logo="",6ter
+#EXTVLCOPT:network-caching=1000
 https://tf1-hd.vercel.app/6ter/playlist.m3u8
-#EXTINF:-1 tvg-id="w9" group-title="France",W9
+#EXTINF:-1 group-title="FRENCH CHANNELS" tvg-logo="",W9
+#EXTVLCOPT:network-caching=1000
 https://tf1-hd.vercel.app/w9/playlist.m3u8
-#EXTINF:-1 tvg-id="rtl9" group-title="France",RTL9
+#EXTINF:-1 group-title="FRENCH CHANNELS" tvg-logo="",RTL9
+#EXTVLCOPT:network-caching=1000
 https://tf1-hd.vercel.app/rtl9/playlist.m3u8
-#EXTINF:-1 tvg-id="histoire" group-title="Documentary",Histoire TV
+#EXTINF:-1 group-title="FRENCH CHANNELS" tvg-logo="",Histoire TV
+#EXTVLCOPT:network-caching=1000
 https://tf1-hd.vercel.app/histoire/playlist.m3u8
-#EXTINF:-1 tvg-id="natgeo" group-title="Documentary",National Geographic
+#EXTINF:-1 group-title="FRENCH CHANNELS" tvg-logo="",National Geographic
+#EXTVLCOPT:network-caching=1000
 https://tf1-hd.vercel.app/natgeo/playlist.m3u8
-#EXTINF:-1 tvg-id="stargate" group-title="Entertainment",Stargate SG-1
+#EXTINF:-1 group-title="FRENCH CHANNELS" tvg-logo="",Stargate SG-1
+#EXTVLCOPT:network-caching=1000
 https://tf1-hd.vercel.app/stargate/playlist.m3u8
-#EXTINF:-1 tvg-name="Ch_3" group-title="Working",gulli
+#EXTINF:-1 group-title="FRENCH CHANNELS" tvg-logo="",gulli
+#EXTVLCOPT:network-caching=1000
 http://tv.streambox.fr/live/testlivestream/testlivestream/3.m3u8
-#EXTINF:-1 tvg-name="Ch_4" group-title="Working",rmc_life
+#EXTINF:-1 group-title="FRENCH CHANNELS" tvg-logo="",rmc_life
+#EXTVLCOPT:network-caching=1000
 http://tv.streambox.fr/live/testlivestream/testlivestream/4.m3u8
-#EXTINF:-1 tvg-name="Ch_5" group-title="Working",TELETOON+
+#EXTINF:-1 group-title="FRENCH CHANNELS" tvg-logo="",TELETOON+
+#EXTVLCOPT:network-caching=1000
 http://tv.streambox.fr/live/testlivestream/testlivestream/5.m3u8
-#EXTINF:-1 tvg-name="Ch_7" group-title="Working",automoto
+#EXTINF:-1 group-title="FRENCH CHANNELS" tvg-logo="",automoto
+#EXTVLCOPT:network-caching=1000
 http://tv.streambox.fr/live/testlivestream/testlivestream/7.m3u8
-#EXTINF:-1 tvg-name="Ch_8" group-title="Working",equipe
+#EXTINF:-1 group-title="FRENCH CHANNELS" tvg-logo="",equipe
+#EXTVLCOPT:network-caching=1000
 http://tv.streambox.fr/live/testlivestream/testlivestream/8.m3u8
-#EXTINF:-1 tvg-name="Ch_9" group-title="Working",bfm tv
+#EXTINF:-1 group-title="FRENCH CHANNELS" tvg-logo="",bfm tv
+#EXTVLCOPT:network-caching=1000
 http://tv.streambox.fr/live/testlivestream/testlivestream/9.m3u8
-#EXTINF:-1 tvg-name="Ch_13" group-title="Working",TMC
+#EXTINF:-1 group-title="FRENCH CHANNELS" tvg-logo="",TMC
+#EXTVLCOPT:network-caching=1000
 http://tv.streambox.fr/live/testlivestream/testlivestream/13.m3u8
-#EXTINF:-1 tvg-name="Ch_15" group-title="Working",M6
+#EXTINF:-1 group-title="FRENCH CHANNELS" tvg-logo="",M6
+#EXTVLCOPT:network-caching=1000
 http://tv.streambox.fr/live/testlivestream/testlivestream/15.m3u8
-#EXTINF:-1 tvg-name="Ch_16" group-title="Working",TF1
+#EXTINF:-1 group-title="FRENCH CHANNELS" tvg-logo="",TF1
+#EXTVLCOPT:network-caching=1000
 http://tv.streambox.fr/live/testlivestream/testlivestream/16.m3u8
-#EXTINF:-1 tvg-name="Ch_17" group-title="Working",TF1_SERIE
+#EXTINF:-1 group-title="FRENCH CHANNELS" tvg-logo="",TF1_SERIE
+#EXTVLCOPT:network-caching=1000
 http://tv.streambox.fr/live/testlivestream/testlivestream/17.m3u8
-#EXTINF:-1 tvg-name="Ch_18" group-title="Working",BEIN_4
+#EXTINF:-1 group-title="FRENCH CHANNELS" tvg-logo="",BEIN_4
+#EXTVLCOPT:network-caching=1000
 http://tv.streambox.fr/live/testlivestream/testlivestream/18.m3u8
-#EXTINF:-1 tvg-name="Ch_19" group-title="Working",BEIN_5
+#EXTINF:-1 group-title="FRENCH CHANNELS" tvg-logo="",BEIN_5
+#EXTVLCOPT:network-caching=1000
 http://tv.streambox.fr/live/testlivestream/testlivestream/19.m3u8
-#EXTINF:-1 tvg-name="Ch_22" group-title="Working",ARTE
+#EXTINF:-1 group-title="FRENCH CHANNELS" tvg-logo="",ARTE
+#EXTVLCOPT:network-caching=1000
 http://tv.streambox.fr/live/testlivestream/testlivestream/22.m3u8
-#EXTINF:-1 tvg-name="Ch_23" group-title="Working",W9
+#EXTINF:-1 group-title="FRENCH CHANNELS" tvg-logo="",W9
+#EXTVLCOPT:network-caching=1000
 http://tv.streambox.fr/live/testlivestream/testlivestream/23.m3u8
-#EXTINF:-1 tvg-name="Ch_24" group-title="Working",SPORT_360
+#EXTINF:-1 group-title="FRENCH CHANNELS" tvg-logo="",SPORT_360
+#EXTVLCOPT:network-caching=1000
 http://tv.streambox.fr/live/testlivestream/testlivestream/24.m3u8
-#EXTINF:-1 tvg-name="Ch_25" group-title="Working",RMC_SPORT
+#EXTINF:-1 group-title="FRENCH CHANNELS" tvg-logo="",RMC_SPORT
+#EXTVLCOPT:network-caching=1000
 http://tv.streambox.fr/live/testlivestream/testlivestream/25.m3u8
-#EXTINF:-1 tvg-name="Ch_27" group-title="Working",BEIN_2
+#EXTINF:-1 group-title="FRENCH CHANNELS" tvg-logo="",BEIN_2
+#EXTVLCOPT:network-caching=1000
 http://tv.streambox.fr/live/testlivestream/testlivestream/27.m3u8
-#EXTINF:-1 tvg-name="Ch_28" group-title="Working",BEIN3
+#EXTINF:-1 group-title="FRENCH CHANNELS" tvg-logo="",BEIN3
+#EXTVLCOPT:network-caching=1000
 http://tv.streambox.fr/live/testlivestream/testlivestream/28.m3u8
-#EXTINF:-1 tvg-name="Ch_29" group-title="Working",IS+_FOOT
+#EXTINF:-1 group-title="FRENCH CHANNELS" tvg-logo="",IS+_FOOT
+#EXTVLCOPT:network-caching=1000
 http://tv.streambox.fr/live/testlivestream/testlivestream/29.m3u8
-#EXTINF:-1 tvg-name="Ch_31" group-title="Working",SPORT+
+#EXTINF:-1 group-title="FRENCH CHANNELS" tvg-logo="",SPORT+
+#EXTVLCOPT:network-caching=1000
 http://tv.streambox.fr/live/testlivestream/testlivestream/31.m3u8
-#EXTINF:-1 tvg-name="Ch_32" group-title="Working",FOOT_+
+#EXTINF:-1 group-title="FRENCH CHANNELS" tvg-logo="",FOOT_+
+#EXTVLCOPT:network-caching=1000
 http://tv.streambox.fr/live/testlivestream/testlivestream/32.m3u8
-#EXTINF:-1 tvg-name="Ch_33" group-title="Working",TFX
+#EXTINF:-1 group-title="FRENCH CHANNELS" tvg-logo="",TFX
+#EXTVLCOPT:network-caching=1000
 http://tv.streambox.fr/live/testlivestream/testlivestream/33.m3u8
-#EXTINF:-1 tvg-name="Ch_34" group-title="Working",FRANCE_3
+#EXTINF:-1 group-title="FRENCH CHANNELS" tvg-logo="",FRANCE_3
+#EXTVLCOPT:network-caching=1000
 http://tv.streambox.fr/live/testlivestream/testlivestream/34.m3u8
-#EXTINF:-1 tvg-name="Ch_35" group-title="Working",ICI
+#EXTINF:-1 group-title="FRENCH CHANNELS" tvg-logo="",ICI
+#EXTVLCOPT:network-caching=1000
 http://tv.streambox.fr/live/testlivestream/testlivestream/35.m3u8
-#EXTINF:-1 tvg-name="Ch_36" group-title="Working",OKOO
+#EXTINF:-1 group-title="FRENCH CHANNELS" tvg-logo="",OKOO
+#EXTVLCOPT:network-caching=1000
 http://tv.streambox.fr/live/testlivestream/testlivestream/36.m3u8
-#EXTINF:-1 tvg-name="Ch_37" group-title="Working",FRANCE_5
+#EXTINF:-1 group-title="FRENCH CHANNELS" tvg-logo="",FRANCE_5
+#EXTVLCOPT:network-caching=1000
 http://tv.streambox.fr/live/testlivestream/testlivestream/37.m3u8
-#EXTINF:-1 tvg-name="Ch_40" group-title="Working",EUROSPORT
+#EXTINF:-1 group-title="FRENCH CHANNELS" tvg-logo="",EUROSPORT
+#EXTVLCOPT:network-caching=1000
 http://tv.streambox.fr/live/testlivestream/testlivestream/40.m3u8
-#EXTINF:-1 tvg-name="Ch_41" group-title="Working",MOTO+
+#EXTINF:-1 group-title="FRENCH CHANNELS" tvg-logo="",MOTO+
+#EXTVLCOPT:network-caching=1000
 http://tv.streambox.fr/live/testlivestream/testlivestream/41.m3u8
-#EXTINF:-1 tvg-name="Ch_42" group-title="Working",CANAL_+
+#EXTINF:-1 group-title="FRENCH CHANNELS" tvg-logo="",CANAL_+
+#EXTVLCOPT:network-caching=1000
 http://tv.streambox.fr/live/testlivestream/testlivestream/42.m3u8
-#EXTINF:-1 tvg-name="Ch_43" group-title="Working",Ch_43
+#EXTINF:-1 group-title="FRENCH CHANNELS" tvg-logo="",Ch_43
+#EXTVLCOPT:network-caching=1000
 http://tv.streambox.fr/live/testlivestream/testlivestream/43.m3u8
-#EXTINF:-1 tvg-name="Ch_45" group-title="Working",Ch_45
+#EXTINF:-1 group-title="FRENCH CHANNELS" tvg-logo="",Ch_45
+#EXTVLCOPT:network-caching=1000
 http://tv.streambox.fr/live/testlivestream/testlivestream/45.m3u8
-#EXTINF:-1 tvg-name="Ch_46" group-title="Working",Ch_46
+#EXTINF:-1 group-title="FRENCH CHANNELS" tvg-logo="",Ch_46
+#EXTVLCOPT:network-caching=1000
 http://tv.streambox.fr/live/testlivestream/testlivestream/46.m3u8
-#EXTINF:-1 tvg-name="Ch_47" group-title="Working",Ch_47
+#EXTINF:-1 group-title="FRENCH CHANNELS" tvg-logo="",Ch_47
+#EXTVLCOPT:network-caching=1000
 http://tv.streambox.fr/live/testlivestream/testlivestream/47.m3u8
-#EXTINF:-1 tvg-name="Ch_48" group-title="Working",Ch_48
+#EXTINF:-1 group-title="FRENCH CHANNELS" tvg-logo="",Ch_48
+#EXTVLCOPT:network-caching=1000
 http://tv.streambox.fr/live/testlivestream/testlivestream/48.m3u8
-#EXTINF:-1 tvg-name="Ch_49" group-title="Working",Ch_49
+#EXTINF:-1 group-title="FRENCH CHANNELS" tvg-logo="",Ch_49
+#EXTVLCOPT:network-caching=1000
 http://tv.streambox.fr/live/testlivestream/testlivestream/49.m3u8
-#EXTINF:-1 tvg-name="Ch_50" group-title="Working",Ch_50
+#EXTINF:-1 group-title="FRENCH CHANNELS" tvg-logo="",Ch_50
+#EXTVLCOPT:network-caching=1000
 http://tv.streambox.fr/live/testlivestream/testlivestream/50.m3u8
-#EXTINF:-1 tvg-name="Ch_52" group-title="Working",LCI
+#EXTINF:-1 group-title="FRENCH CHANNELS" tvg-logo="",LCI
+#EXTVLCOPT:network-caching=1000
 http://tv.streambox.fr/live/testlivestream/testlivestream/52.m3u8
-#EXTINF:-1 tvg-name="Ch_54" group-title="Working",CNEWS
+#EXTINF:-1 group-title="FRENCH CHANNELS" tvg-logo="",CNEWS
+#EXTVLCOPT:network-caching=1000
 http://tv.streambox.fr/live/testlivestream/testlivestream/54.m3u8
-#EXTINF:-1 tvg-name="Ch_58" group-title="Working",EUROSPORT1
+#EXTINF:-1 group-title="FRENCH CHANNELS" tvg-logo="",EUROSPORT1
+#EXTVLCOPT:network-caching=1000
 http://tv.streambox.fr/live/testlivestream/testlivestream/58.m3u8
-#EXTINF:-1 tvg-name="Ch_60" group-title="Working",Ch_60
+#EXTINF:-1 group-title="FRENCH CHANNELS" tvg-logo="",Ch_60
+#EXTVLCOPT:network-caching=1000
 http://tv.streambox.fr/live/testlivestream/testlivestream/60.m3u8
-#EXTINF:-1 tvg-name="Ch_66" group-title="Working",RMC_DECOUVERTE
+#EXTINF:-1 group-title="FRENCH CHANNELS" tvg-logo="",RMC_DECOUVERTE
+#EXTVLCOPT:network-caching=1000
 http://tv.streambox.fr/live/testlivestream/testlivestream/66.m3u8
-#EXTINF:-1 tvg-name="Ch_67" group-title="Working",6TER
+#EXTINF:-1 group-title="FRENCH CHANNELS" tvg-logo="",6TER
+#EXTVLCOPT:network-caching=1000
 http://tv.streambox.fr/live/testlivestream/testlivestream/67.m3u8
-#EXTINF:-1 tvg-name="Ch_68" group-title="Working",CSTAR
+#EXTINF:-1 group-title="FRENCH CHANNELS" tvg-logo="",CSTAR
+#EXTVLCOPT:network-caching=1000
 http://tv.streambox.fr/live/testlivestream/testlivestream/68.m3u8
-#EXTINF:-1 tvg-name="Ch_69" group-title="Working",MTV
+#EXTINF:-1 group-title="FRENCH CHANNELS" tvg-logo="",MTV
+#EXTVLCOPT:network-caching=1000
 http://tv.streambox.fr/live/testlivestream/testlivestream/69.m3u8
-#EXTINF:-1 tvg-name="Ch_73" group-title="Working",RMC_STORY
+#EXTINF:-1 group-title="FRENCH CHANNELS" tvg-logo="",RMC_STORY
+#EXTVLCOPT:network-caching=1000
 http://tv.streambox.fr/live/testlivestream/testlivestream/73.m3u8
-#EXTINF:-1 tvg-name="Ch_80" group-title="Working",LIGUE1
+#EXTINF:-1 group-title="FRENCH CHANNELS" tvg-logo="",LIGUE1
+#EXTVLCOPT:network-caching=1000
 http://tv.streambox.fr/live/testlivestream/testlivestream/80.m3u8
-#EXTINF:-1 tvg-name="Ch_81" group-title="Working",RTL9
+#EXTINF:-1 group-title="FRENCH CHANNELS" tvg-logo="",RTL9
+#EXTVLCOPT:network-caching=1000
 http://tv.streambox.fr/live/testlivestream/testlivestream/81.m3u8
-#EXTINF:-1 tvg-name="Ch_82" group-title="Working",TEVA
+#EXTINF:-1 group-title="FRENCH CHANNELS" tvg-logo="",TEVA
+#EXTVLCOPT:network-caching=1000
 http://tv.streambox.fr/live/testlivestream/testlivestream/82.m3u8
-#EXTINF:-1 tvg-name="Ch_83" group-title="Working",ChASSE&PECHE
+#EXTINF:-1 group-title="FRENCH CHANNELS" tvg-logo="",ChASSE&PECHE
+#EXTVLCOPT:network-caching=1000
 http://tv.streambox.fr/live/testlivestream/testlivestream/83.m3u8
-#EXTINF:-1 tvg-name="Ch_90" group-title="Working",MEZZO
+#EXTINF:-1 group-title="FRENCH CHANNELS" tvg-logo="",MEZZO
+#EXTVLCOPT:network-caching=1000
 http://tv.streambox.fr/live/testlivestream/testlivestream/90.m3u8
-#EXTINF:-1 tvg-name="Ch_92" group-title="Working",NICK_JENIOR
+#EXTINF:-1 group-title="FRENCH CHANNELS" tvg-logo="",NICK_JENIOR
+#EXTVLCOPT:network-caching=1000
 http://tv.streambox.fr/live/testlivestream/testlivestream/92.m3u8
-#EXTINF:-1 tvg-name="Ch_93" group-title="Working",PIWI+
+#EXTINF:-1 group-title="FRENCH CHANNELS" tvg-logo="",PIWI+
+#EXTVLCOPT:network-caching=1000
 http://tv.streambox.fr/live/testlivestream/testlivestream/93.m3u8
-#EXTINF:-1 tvg-name="Ch_121" group-title="Working",SCI_FI
+#EXTINF:-1 group-title="FRENCH CHANNELS" tvg-logo="",SCI_FI
+#EXTVLCOPT:network-caching=1000
 http://tv.streambox.fr/live/testlivestream/testlivestream/121.m3u8
-#EXTINF:-1 tvg-name="Ch_122" group-title="Working",SAISONS
+#EXTINF:-1 group-title="FRENCH CHANNELS" tvg-logo="",SAISONS
+#EXTVLCOPT:network-caching=1000
 http://tv.streambox.fr/live/testlivestream/testlivestream/122.m3u8
-#EXTINF:-1 tvg-name="Ch_124" group-title="Working",FRANCEINFO
+#EXTINF:-1 group-title="FRENCH CHANNELS" tvg-logo="",FRANCEINFO
+#EXTVLCOPT:network-caching=1000
 http://tv.streambox.fr/live/testlivestream/testlivestream/124.m3u8
-#EXTINF:-1 tvg-name="Ch_125" group-title="Working",T18
+#EXTINF:-1 group-title="FRENCH CHANNELS" tvg-logo="",T18
+#EXTVLCOPT:network-caching=1000
 http://tv.streambox.fr/live/testlivestream/testlivestream/125.m3u8
-#EXTINF:-1 tvg-name="Ch_127" group-title="Working",PUBLIC_SENAT
+#EXTINF:-1 group-title="FRENCH CHANNELS" tvg-logo="",PUBLIC_SENAT
+#EXTVLCOPT:network-caching=1000
 http://tv.streambox.fr/live/testlivestream/testlivestream/127.m3u8
-#EXTINF:-1 tvg-name="Ch_134" group-title="Working",NOVO
+#EXTINF:-1 group-title="FRENCH CHANNELS" tvg-logo="",NOVO
+#EXTVLCOPT:network-caching=1000
 http://tv.streambox.fr/live/testlivestream/testlivestream/134.m3u8
-#EXTINF:-1 tvg-name="Ch_138" group-title="Working",TOUT_LHISTOIRE
+#EXTINF:-1 group-title="FRENCH CHANNELS" tvg-logo="",TOUT_LHISTOIRE
+#EXTVLCOPT:network-caching=1000
 http://tv.streambox.fr/live/testlivestream/testlivestream/138.m3u8
-#EXTINF:-1 tvg-name="Ch_140" group-title="Working",SCIENCE&VIE
+#EXTINF:-1 group-title="FRENCH CHANNELS" tvg-logo="",SCIENCE&VIE
+#EXTVLCOPT:network-caching=1000
 http://tv.streambox.fr/live/testlivestream/testlivestream/140.m3u8
-#EXTINF:-1 tvg-name="Ch_143" group-title="Working",ANIMAUX
+#EXTINF:-1 group-title="FRENCH CHANNELS" tvg-logo="",ANIMAUX
+#EXTVLCOPT:network-caching=1000
 http://tv.streambox.fr/live/testlivestream/testlivestream/143.m3u8
-#EXTINF:-1 tvg-name="Ch_144" group-title="Working",RMC_MYSTERE
+#EXTINF:-1 group-title="FRENCH CHANNELS" tvg-logo="",RMC_MYSTERE
+#EXTVLCOPT:network-caching=1000
 http://tv.streambox.fr/live/testlivestream/testlivestream/144.m3u8
-#EXTINF:-1 tvg-name="Ch_153" group-title="Working",RMC_MECANIC
+#EXTINF:-1 group-title="FRENCH CHANNELS" tvg-logo="",RMC_MECANIC
+#EXTVLCOPT:network-caching=1000
 http://tv.streambox.fr/live/testlivestream/testlivestream/153.m3u8
-#EXTINF:-1 tvg-name="Ch_154" group-title="Working",RMC_WOW
+#EXTINF:-1 group-title="FRENCH CHANNELS" tvg-logo="",RMC_WOW
+#EXTVLCOPT:network-caching=1000
 http://tv.streambox.fr/live/testlivestream/testlivestream/154.m3u8
-#EXTINF:-1 tvg-name="Ch_158" group-title="Working",DAZN_FORMULA
+#EXTINF:-1 group-title="FRENCH CHANNELS" tvg-logo="",DAZN_FORMULA
+#EXTVLCOPT:network-caching=1000
 http://tv.streambox.fr/live/testlivestream/testlivestream/158.m3u8
-#EXTINF:-1 tvg-name="Ch_159" group-title="Working",DAZN_4
+#EXTINF:-1 group-title="FRENCH CHANNELS" tvg-logo="",DAZN_4
+#EXTVLCOPT:network-caching=1000
 http://tv.streambox.fr/live/testlivestream/testlivestream/159.m3u8
-#EXTINF:-1 tvg-name="Ch_160" group-title="Working",M+
+#EXTINF:-1 group-title="FRENCH CHANNELS" tvg-logo="",M+
+#EXTVLCOPT:network-caching=1000
 http://tv.streambox.fr/live/testlivestream/testlivestream/160.m3u8
-#EXTINF:-1 tvg-name="Ch_170" group-title="Working",AUTOPLUS
+#EXTINF:-1 group-title="FRENCH CHANNELS" tvg-logo="",AUTOPLUS
+#EXTVLCOPT:network-caching=1000
 http://tv.streambox.fr/live/testlivestream/testlivestream/170.m3u8
-#EXTINF:-1 tvg-name="Ch_171" group-title="Working",USHUAIA_HD
+#EXTINF:-1 group-title="FRENCH CHANNELS" tvg-logo="",USHUAIA_HD
+#EXTVLCOPT:network-caching=1000
 http://tv.streambox.fr/live/testlivestream/testlivestream/171.m3u8
-#EXTINF:-1 tvg-name="Ch_186" group-title="Working",Ch_186
+#EXTINF:-1 group-title="FRENCH CHANNELS" tvg-logo="",Ch_186
+#EXTVLCOPT:network-caching=1000
 http://tv.streambox.fr/live/testlivestream/testlivestream/186.m3u8
-#EXTINF:-1 tvg-name="Ch_201" group-title="Working",NICKO
+#EXTINF:-1 group-title="FRENCH CHANNELS" tvg-logo="",NICKO
+#EXTVLCOPT:network-caching=1000
 http://tv.streambox.fr/live/testlivestream/testlivestream/201.m3u8
-#EXTINF:-1 tvg-name="Ch_211" group-title="Working",NICKTOON
+#EXTINF:-1 group-title="FRENCH CHANNELS" tvg-logo="",NICKTOON
+#EXTVLCOPT:network-caching=1000
 http://tv.streambox.fr/live/testlivestream/testlivestream/211.m3u8
-#EXTINF:-1 tvg-name="Ch_224" group-title="Working",HISTOIRE
+#EXTINF:-1 group-title="FRENCH CHANNELS" tvg-logo="",HISTOIRE
+#EXTVLCOPT:network-caching=1000
 http://tv.streambox.fr/live/testlivestream/testlivestream/224.m3u8
 #EXTINF:-1 group-title="FRENCH CHANNELS" tvg-logo="",TF1
 #EXTVLCOPT:network-caching=1000
@@ -1262,47 +1350,12 @@ https://live.kwikmotion.com/sharjahtvquranlive/shqurantv.smil/playlist.m3u8
 
 #EXTINF:-1 group-title="ARABIC CHANNELS" tvg-logo="",entv hd
 https://entv-redirect.vercel.app/playlist.m3u8
-
-#EXTINF:-1 tvg-id="AbuDhabi.ae" tvg-name="Abu Dhabi TV" group-title="UAE",Abu Dhabi TV
+#EXTINF:-1 group-title="ARABIC CHANNELS" tvg-logo="",Abu Dhabi TV
 https://rtshd-redirect.vercel.app/abudhabi/playlist.m3u8
 
 
 
 #################################### UK CHANNELS ####################################
-#EXTINF:-1 group-title="UK CHANNELS" tvg-id="" tvg-logo="",Film4
-https://viamotionhsi.netplus.ch/live/eds/film4/browser-dash/film4.mpd
-#EXTINF:-1 group-title="UK CHANNELS" tvg-id="" tvg-logo="",More4
-https://viamotionhsi.netplus.ch/live/eds/more4/browser-dash/more4.mpd
-#EXTINF:-1 group-title="UK CHANNELS" tvg-id="" tvg-logo="",Channel 5
-https://viamotionhsi.netplus.ch/live/eds/channel5/browser-dash/channel5.mpd
-#EXTINF:-1 group-title="UK CHANNELS" tvg-id="" tvg-logo="",Paramount
-https://viamotionhsi.netplus.ch/live/eds/paramount/browser-dash/paramount.mpd
-#EXTINF:-1 group-title="UK CHANNELS" tvg-id="" tvg-logo="",Food Network
-https://viamotionhsi.netplus.ch/live/eds/foodnetwork/browser-dash/foodnetwork.mpd
-#EXTINF:-1 group-title="UK CHANNELS" tvg-id="" tvg-logo="",Bloomberg
-https://viamotionhsi.netplus.ch/live/eds/bloomberg/browser-dash/bloomberg.mpd
-#EXTINF:-1 group-title="UK CHANNELS" tvg-id="" tvg-logo="",Fashion TV
-https://viamotionhsi.netplus.ch/live/eds/fashiontv/browser-dash/fashiontv.mpd
-#EXTINF:-1 group-title="UK CHANNELS" tvg-id="" tvg-logo="",CNBC
-https://viamotionhsi.netplus.ch/live/eds/cnbc/browser-dash/cnbc.mpd
-#EXTINF:-1 group-title="UK CHANNELS" tvg-id="" tvg-logo="",Al Jazeera
-https://viamotionhsi.netplus.ch/live/eds/aljazeera/browser-dash/aljazeera.mpd
-#EXTINF:-1 group-title="UK CHANNELS" tvg-id="" tvg-logo="",CNN
-https://viamotionhsi.netplus.ch/live/eds/cnn/browser-dash/cnn.mpd
-#EXTINF:-1 group-title="UK CHANNELS" tvg-id="" tvg-logo="",Sky News
-https://viamotionhsi.netplus.ch/live/eds/skynews/browser-dash/skynews.mpd
-#EXTINF:-1 group-title="UK CHANNELS" tvg-id="" tvg-logo="",ITV4
-https://viamotionhsi.netplus.ch/live/eds/itv4/browser-dash/itv4.mpd
-#EXTINF:-1 group-title="UK CHANNELS" tvg-id="" tvg-logo="",ITV3
-https://viamotionhsi.netplus.ch/live/eds/itv3/browser-dash/itv3.mpd
-#EXTINF:-1 group-title="UK CHANNELS" tvg-id="" tvg-logo="",ITV2
-https://viamotionhsi.netplus.ch/live/eds/itv2/browser-dash/itv2.mpd
-#EXTINF:-1 group-title="UK CHANNELS" tvg-id="" tvg-logo="",ITV1
-https://viamotionhsi.netplus.ch/live/eds/itv1/browser-dash/itv1.mpd
-#EXTINF:-1 group-title="UK CHANNELS" tvg-id="" tvg-logo="",BBC2
-https://viamotionhsi.netplus.ch/live/eds/bbc2/browser-dash/bbc2.mpd
-#EXTINF:-1 group-title="UK CHANNELS" tvg-id="" tvg-logo="",BBC3 CBBC
-https://viamotionhsi.netplus.ch/live/eds/bbc3cbbc/browser-dash/bbc3cbbc.mpd
 
 ####################### DE #############################
 #EXTINF:-1 group-title="DE AT CH" tvg-id="" tvg-logo="",ectv
