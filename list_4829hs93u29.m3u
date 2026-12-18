@@ -558,7 +558,7 @@ http://151.80.18.177:86/Canal_J_HD/index.m3u8
 http://xxip9.top:8080/live/gscQ3v/779460/57371.ts
 #EXTINF:-1 group-title="KIDS CHANNELS" tvg-logo="",MANGAS HD
 #EXTVLCOPT:network-caching=1000
-http://45.90.106.7:9790/play/TbZ4097U5@F5L
+https://vavoo.to/live2/play3/139408412.m3u8
 #EXTINF:-1 group-title="KIDS CHANNELS" tvg-logo="",JEEM AR HD
 https://jeem-redirect.vercel.app/playlist.m3u8
 #EXTINF:-1 group-title="KIDS CHANNELS" tvg-logo="",KNOWNLODGE KIDS 
