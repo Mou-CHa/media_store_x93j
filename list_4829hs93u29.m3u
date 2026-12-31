@@ -641,9 +641,12 @@ https://livecdn.use1-0004.jwplive.com/live/sites/ancjtigb/media/o9WzVuTG/live.is
 https://d3b73b34o7cvkq.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-gz2sgqzp076kf/adn.m3u8
 #EXTINF:-1 group-title="KIDS CHANNELS" tvg-logo="",6play-gulli
 https://origin-m6web.live.6cloud.fr/out/v1/6play/6play-gulli/cmaf_q2hyb21h/hls-short-sd.m3u8
-#EXTINF:-1 group-title="KIDS CHANNELS" tvg-logo="",/gulli_hls_sd
+#EXTINF:-1 group-title="KIDS CHANNELS" tvg-logo="",gulli_hls_sd
 https://lbcdn.6cloud.fr/resource/m6web/l/gulli_hls_sd_short_q2hyb21h.m3u8?groups[]=m6web-live-gulli_ext
-
+#EXTINF:-1 group-title="ARABIC CHANNELS" tvg-logo="",Mangas tv
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6D:8D:1E&stream=941740&extension=ts&play_token=vORILFCWuM
+#EXTINF:-1 group-title="ARABIC CHANNELS" tvg-logo="",telequebic
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6D:8D:1E&stream=900652&extension=ts&play_token=buuQe6K9FH
 
 
 #################################### EDU ####################################
@@ -675,9 +678,15 @@ https://live-documentary.asharq.com/asharq.m3u8
 https://live-discovery.asharq.com/asharq.m3u8
 #EXTINF:-1 group-title="DOCUMENTARY" tvg-logo="",ASHARQ news
 https://live-news.asharq.com/asharq.m3u8
-
 #EXTINF:-1 group-title="DOCUMENTARY" tvg-logo="",jazira docu
 https://live-hls-web-ajd-ll-bp.thehlive.com/AJD/index.m3u8
+#EXTINF:-1 group-title="DOCUMENTARY" tvg-logo="",AL ARABY KW
+https://kwtktvata.cdn.mangomolo.com/ktva/smil:tktva.stream.smil/chunklist_t1.m3u8
+#EXTINF:-1 group-title="ARABIC CHANNELS" tvg-logo="",WATHQIYA EGY
+https://fastly.live.brightcove.com/1874402446874687174/eu-west-1/6057955906001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoiZGd4MWQ4LmVncmVzcy5mZDJ2eHIiLCJhY2NvdW50X2lkIjoiNjA1Nzk1NTkwNjAwMSIsImVobiI6ImZhc3RseS5saXZlLmJyaWdodGNvdmUuY29tIiwiaXNzIjoiYmxpdmUtcGxheWJhY2stc291cmNlLWFwaSIsInN1YiI6InBhdGhtYXB0b2tlbiIsImF1ZCI6WyI2MDU3OTU1OTA2MDAxIl0sImp0aSI6IjE4NzQ0MDI0NDY4NzQ2ODcxNzQifQ.wgcD9YVzxzEY1_nOJ1Iw7vIubOGaEVW34H5REOSw6ME/playlist-hls.m3u8
+#EXTINF:-1 group-title="ARABIC CHANNELS" tvg-logo="",AD Nat Geo HD
+http://185.9.2.18/chid_597/index.m3u8
+
 #EXTINF:-1 group-title="DOCUMENTARY" tvg-logo="",Love the Planet
 https://amg01821-lovetvchannels-lovetheplanetfrsamsung-samsungfr-hfam1.amagi.tv/playlist/amg01821-lovetvchannels-lovetheplanetfrsamsung-samsungfr/playlist.m3u8
 #EXTINF:-1 group-title="DOCUMENTARY" tvg-id="" tvg-logo="",national_geo AR
@@ -699,8 +708,7 @@ http://95.67.12.82:9098
 https://bamus-lovenature-lg.amagi.tv/1080p-cc/index.m3u8
 #EXTINF:-1 group-title="DOCUMENTARY" tvg-logo="",BBC EarthA
 https://amg00793-amg00793c6-xumo-us-2669.playouts.now.amagi.tv/BBCStudios-BBCEarthA-hls/playlist.m3u8
-#EXTINF:-1 group-title="DOCUMENTARY" tvg-logo="",AL ARABY KW
-https://kwtktvata.cdn.mangomolo.com/ktva/smil:tktva.stream.smil/chunklist.m3u8
+
 #EXTINF:-1 group-title="DOCUMENTARY" tvg-logo="",BBCEarthA AMGI
 https://amg00793-amg00793c6-xumo-us-2669.playouts.now.amagi.tv/BBCStudios-BBCEarthA-hls/playlist.m3u8
 #EXTINF:-1 group-title="DOCUMENTARY" tvg-logo="",ANIMALPLANET EN
@@ -723,7 +731,6 @@ https://d1dagx0hs2fkxs.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68
 #################################### US CHANNELS ####################################
 #EXTINF:-1 group-title="US CHANNELS" tvg-logo="",abc-news
 https://abc-news-dmd-streams-1.akamaized.net/out/v1/701126012d044971b3fa89406a440133/index_8.m3u8
-https://bbc1-redirect.vercel.app/playlist.m3u8
 #EXTINF:-1 group-title="US CHANNELS" tvg-logo="",hallmark
 http://4.30.180.36:8420/hallmark/index.m3u8?token=test
 #EXTINF:-1 group-title="US CHANNELS" tvg-logo="",lifetime
@@ -1075,8 +1082,6 @@ http://185.9.2.18/chid_423/index.m3u8
 http://185.9.2.18/chid_516/index.m3u8
 #EXTINF:-1 group-title="ARABIC CHANNELS" tvg-logo="",LBC Inter
 http://185.9.2.18/chid_521/index.m3u8
-#EXTINF:-1 group-title="ARABIC CHANNELS" tvg-logo="",AD Nat Geo HD
-http://185.9.2.18/chid_597/index.m3u8
 #EXTINF:-1 group-title="ARABIC CHANNELS" tvg-logo="",ALhayat
 http://185.9.2.18/chid_659/index.m3u8
 #EXTINF:-1 group-title="ARABIC CHANNELS" tvg-logo="",CBC Drama
@@ -1183,17 +1188,11 @@ https://shd-gcp-live.edgenextcdn.net/live/bitmovin-al-souriya-tv/e3150760fa5fd62
 #EXTINF:-1 group-title="ARABIC CHANNELS" tvg-logo="",iShtarHD
 https://stream.ishtartv.com/live/iShtarHD/playlist.m3u8
 
-#EXTINF:-1 group-title="ARABIC CHANNELS" tvg-logo="",WATHQIYA EGY
-https://fastly.live.brightcove.com/1874402446874687174/eu-west-1/6057955906001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoiZGd4MWQ4LmVncmVzcy5mZDJ2eHIiLCJhY2NvdW50X2lkIjoiNjA1Nzk1NTkwNjAwMSIsImVobiI6ImZhc3RseS5saXZlLmJyaWdodGNvdmUuY29tIiwiaXNzIjoiYmxpdmUtcGxheWJhY2stc291cmNlLWFwaSIsInN1YiI6InBhdGhtYXB0b2tlbiIsImF1ZCI6WyI2MDU3OTU1OTA2MDAxIl0sImp0aSI6IjE4NzQ0MDI0NDY4NzQ2ODcxNzQifQ.wgcD9YVzxzEY1_nOJ1Iw7vIubOGaEVW34H5REOSw6ME/playlist-hls.m3u8
-
 #EXTINF:-1 group-title="ARABIC CHANNELS" tvg-logo="",samira tv HD
 http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6D:8D:1E&stream=368757&extension=ts&play_token=d8xnyixs5b
 
-#EXTINF:-1 group-title="ARABIC CHANNELS" tvg-logo="",Mangas tv
-http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6D:8D:1E&stream=941740&extension=ts&play_token=vORILFCWuM
 
-#EXTINF:-1 group-title="ARABIC CHANNELS" tvg-logo="",telequebic
-http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6D:8D:1E&stream=900652&extension=ts&play_token=buuQe6K9FH
+
 
 
 
@@ -1203,8 +1202,7 @@ http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6D:8D:1E&stream=900652&e
 #################################### UK CHANNELS ####################################
 
 ####################### DE #############################
-#EXTINF:-1 group-title="DE AT CH" tvg-id="" tvg-logo="",ectv
-https://dash2.antik.sk/live/test_ectv_hd_1200/playlist.m3u8
+
 #EXTINF:-1 group-title="DE AT CH" tvg-id="" tvg-logo="",sixx
 https://dash4.antik.sk/live/test_sixx_tizen/playlist.m3u8
 #EXTINF:-1 group-title="DE AT CH" tvg-id="" tvg-logo="",kika hd
@@ -1921,11 +1919,6 @@ https://dtsszjrztq9ti.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a
 
 
 
-####################### TR #############################
-#EXTINF:-1 group-title="TR" tvg-id="" tvg-logo="",trt
-https://andro.evrenesoglu57.click/checklist/androstreamlivetrt1.m3u8
-
-
 #################################### SPORTS CHANNELS ####################################
 #EXTINF:-1 tvg-id="beIN1.qa" tvg-name="beIN Sports 1" group-title="beIN Sports",beIN Sports 1
 https://rtshd-redirect.vercel.app/bein1/playlist.m3u8
@@ -1963,21 +1956,11 @@ https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_max/live.livx/playl
 
 #################################### Edu TV ####################################
 #EXTINF:-1 group-title="Edu TV" tvg-logo="",Madrassa
-https://py.dencreak.com/meta/16443.m3u8?token=taeut5.UGzQrSP_G3oE-XHa&
+
 
 #################################### other TV ####################################
-#EXTINF:-1,KQKED
-https://kqeddt2.lls.pbs.org/kqeddt2-hls.m3u8
-#EXTINF:-1,KVIE
-https://kviedt2.lls.pbs.org/kviedt2-hls.m3u8
-#EXTINF:-1,wetadt5
-https://wetadt5.lls.pbs.org/wetadt5-cmaf-hls.m3u8
-#EXTINF:-1,world.lls.pbs
-https://world.lls.pbs.org/index.m3u8
-#EXTINF:-1,fnx.lls.pbs
-https://fnx.lls.pbs.org/index.m3u8
-#EXTINF:-1,create.lls.pbs
-https://create.lls.pbs.org/index.m3u8
+
+
 #EXTINF:-1,azt
 https://azt-cl.otteravision.com/azt/cl/cl_540p.m3u8
 #EXTINF:-1,ESTRALLA
@@ -1999,11 +1982,10 @@ http://79.127.238.228:14093/
 http://79.127.238.228:14157/
 #EXTINF:-1,Ch_14173 
 http://79.127.238.228:14173/
-#EXTINF:-1,Ch_14175 
+#EXTINF:-1,music braz
 http://79.127.238.228:14175/
-#EXTINF:-1,Ch_14217 
-http://79.127.238.228:14217/
-#EXTINF:-1,Ch_14402
+
+#EXTINF:-1,gnt braz
 http://79.127.238.228:14402/
 #EXTINF:-1,ARD
 http://41.205.93.154/ZDF/index.m3u8
@@ -2013,18 +1995,12 @@ https://dash2.antik.sk/live/test_rai_uno_tizen/playlist.m3u8
 https://dash2.antik.sk/live/test_rai_tre_tizen/playlist.m3u8
 #EXTINF:-1,arte_avc
 https://dash4.antik.sk/live/test_arte_avc_25p/playlist.m3u8
-#EXTINF:-1,Unknown
-https://kikahls.akamaized.net/hls/live/2022690/livetvkika_ww/master.m3u8
-#EXTINF:-1,Unknown
-https://7nyaler.streamhostingcdn.top/stream/50/index.m3u8&exp=1786832568&sig=abea91405729fce615a7f98324e155af30008549d1e60a754effdfbff015fae8
+
 #EXTINF:-1,daserste
 https://daserste-live.ard-mcdn.de/daserste/live/hls/int/master.m3u8
 #EXTINF:-1,mtv lenanon
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mtv-lebanon/b8ebb2a5affb812f1541712adde10e26/index.m3u8
-#EXTINF:-1,makan 11
-https://n-160-3.cdn.avcom-bezeq.tv/webcache/redge-il/livehls/oil/kancdn-live/live/makan/live.livx/playlist.m3u8
-#EXTINF:-1,Gulli
-http://99.27.51.147:8080/Gulli/index.m3u8
+
 #EXTINF:-1,HALLMAR_MOVIE&MORE_XMO
 https://dbrb49pjoymg4.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-ams-aws/master.m3u8?ads.xumo_channelId=99991709
 #EXTINF:-1,moviesphereuk
@@ -2039,8 +2015,6 @@ https://edge13.vedge.infomaniak.com/livecast/ik:event/manifest.m3u8
 https://edge11.vedge.infomaniak.com/livecast/ik:onefmhd/manifest.m3u8
 #EXTINF:-1,carac3
 https://lfmhd.vedge.infomaniak.com/livecast/lfmhd/playlist.m3u8
-#EXTINF:-1,ENGLISH CLUB TV
-https://dash2.antik.sk/live/test_ectv_hd_1200/playlist.m3u8
 #EXTINF:-1,ir tv
 https://edge22.776740.ir.cdn.ir/hls2/tv3.m3u8
 #EXTINF:-1,1+1
