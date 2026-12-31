@@ -508,6 +508,55 @@ http://192.99.186.30/stream/277/index.m3u8
 #EXTINF:-1 group-title="FRENCH CHANNELS" tvg-logo="",SEASON
 #EXTVLCOPT:network-caching=1000
 http://192.99.186.30/stream/279/index.m3u8
+#EXTINF:-1 group-title="FRENCH CHANNELS" tvg-logo="",ushuaia-live
+https://n-2-1.eu.cdn-redge.media/livehls/oeu/mt/live/ushuaia/live.livx/playlist.m3u8
+#EXTINF:-1 group-title="FRENCH CHANNELS" tvg-logo="",arte_fr-live
+https://n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/arte_fr/live.livx/playlist.m3u8
+
+
+#EXTINF:-1 group-title="FRENCH CHANNELS" tvg-logo="",tf1-live
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/tf1/live.livx/playlist.m3u8
+#EXTINF:-1 group-title="FRENCH CHANNELS" tvg-logo="",tf1_series_films-live
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/tf1_series_films/live.livx/playlist.m3u8
+#EXTINF:-1 group-title="FRENCH CHANNELS" tvg-logo="",france_2-live
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/france_2/live.livx/playlist.m3u8
+#EXTINF:-1 group-title="FRENCH CHANNELS" tvg-logo="",france_3-live
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/france_3/live.livx/playlist.m3u8
+#EXTINF:-1 group-title="FRENCH CHANNELS" tvg-logo="",france_4-live
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/france_4/live.livx/playlist.m3u8
+#EXTINF:-1 group-title="FRENCH CHANNELS" tvg-logo="",france_5-live
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/france_5/live.livx/playlist.m3u8
+#EXTINF:-1 group-title="FRENCH CHANNELS" tvg-logo="",gulli-live
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/gulli/live.livx/playlist.m3u8
+#EXTINF:-1 group-title="FRENCH CHANNELS" tvg-logo="",tfx-live
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/tfx/live.livx/playlist.m3u8
+#EXTINF:-1 group-title="FRENCH CHANNELS" tvg-logo="",arte_fr-live
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/arte/live.livx/playlist.m3u8
+
+#EXTINF:-1 group-title="FRENCH CHANNELS" tvg-logo="",M6_HD
+http://212.102.60.80:80/M6/playlist.m3u8
+
+#EXTINF:-1 group-title="FRENCH CHANNELS" tvg-logo="",W9_HD
+http://212.102.60.80:80/W9/playlist.m3u8
+
+#EXTINF:-1 group-title="FRENCH CHANNELS" tvg-logo="",TMC_HD
+http://212.102.60.80:80/TMC/playlist.m3u8
+
+#EXTINF:-1 group-title="FRENCH CHANNELS" tvg-logo="",LCI_HD
+http://212.102.60.80:80/LCI/playlist.m3u8
+
+#EXTINF:-1 group-title="FRENCH CHANNELS" tvg-logo="",D17_HD
+http://212.102.60.80:80/D17/playlist.m3u8
+
+#EXTINF:-1 group-title="FRENCH CHANNELS" tvg-logo="",Cherie25_HD
+http://212.102.60.80:80/Cherie25/playlist.m3u8
+
+#EXTINF:-1 group-title="FRENCH CHANNELS" tvg-logo="",Arte_HD
+http://212.102.60.80:80/Arte/playlist.m3u8
+
+#EXTINF:-1 group-title="FRENCH CHANNELS" tvg-logo="",Eurosport2_HD
+http://212.102.60.80:80/Eurosport2/playlist.m3u8
+
 
 #################################### KIDS CHANNELS ####################################
 #EXTINF:-1 group-title="KIDS CHANNELS" tvg-logo="",TVO Kids
@@ -534,7 +583,7 @@ https://fast.kwikmotion.com/roya/kids/playlist.m3u8
 #EXTINF:-1 group-title="KIDS CHANNELS" tvg-logo="",Roya Kids Originals
 https://playlist.fasttvcdn.com/pl/ptllxjd03j6g9oxxjdfapg/roya-kids-originals/playlist.m3u8
 #EXTINF:-1 group-title="KIDS CHANNELS" tvg-logo="",ROTANA KIDS
-https://cdn1.iptvcdn.tv/mcnc/ROTANA_KIDS/chunks.m3u8?&token=demo
+https://jor-redirect.vercel.app/kids/playlist.m3u8
 #EXTINF:-1 group-title="KIDS CHANNELS" tvg-logo="",ROYA KIDS STORY
 https://playlist.fasttvcdn.com/pl/ptllxjd03j6g9oxxjdfapg/roya-kids-stories/playlist.m3u8
 #EXTINF:-1 group-title="KIDS CHANNELS" tvg-logo="",ABC KIDS
@@ -588,8 +637,12 @@ http://193.254.245.162/GULLI/index.m3u8
 http://41.205.93.154/BOOMERANG/index.m3u8
 #EXTINF:-1 group-title="KIDS CHANNELS" tvg-logo="",TFO HD
 https://livecdn.use1-0004.jwplive.com/live/sites/ancjtigb/media/o9WzVuTG/live.isml/.mpd
-
+#EXTINF:-1 group-title="KIDS CHANNELS" tvg-logo="",ADN ANIME
 https://d3b73b34o7cvkq.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-gz2sgqzp076kf/adn.m3u8
+#EXTINF:-1 group-title="KIDS CHANNELS" tvg-logo="",6play-gulli
+https://origin-m6web.live.6cloud.fr/out/v1/6play/6play-gulli/cmaf_q2hyb21h/hls-short-sd.m3u8
+#EXTINF:-1 group-title="KIDS CHANNELS" tvg-logo="",/gulli_hls_sd
+https://lbcdn.6cloud.fr/resource/m6web/l/gulli_hls_sd_short_q2hyb21h.m3u8?groups[]=m6web-live-gulli_ext
 
 
 
@@ -615,7 +668,7 @@ https://bamusa-naturetime-emea-eng-rakuten.amagi.tv/playlist.m3u8
 #EXTINF:-1 group-title="DOCUMENTARY" tvg-logo="",NATURE TIME FR
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00090-blueantmedia-naturetime-samsungfr/playlist.m3u8
 #EXTINF:-1 group-title="DOCUMENTARY" tvg-logo="",ROYA DOCU
-https://fast.kwikmotion.com/roya/documentaries/playlist.m3u8
+https://jor-redirect.vercel.app/documentaries/playlist.m3u8
 #EXTINF:-1 group-title="DOCUMENTARY" tvg-logo="", ASHARQ DOCU
 https://live-documentary.asharq.com/asharq.m3u8
 #EXTINF:-1 group-title="DOCUMENTARY" tvg-logo="",ASHARQ DISCOVERY 
@@ -825,6 +878,41 @@ http://41.223.30.230/RAI1/index.m3u8
 http://102.129.186.182:81/rai1/index.m3u8
 
 
+#EXTINF:-1 tvg-id="Rai1" tvg-name="Rai 1" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fa/Rai_1_-_Logo_2016.svg/960px-Rai_1_-_Logo_2016.svg.png",Rai 1
+http://team-tv.co:81/rai1/index.m3u8
+#EXTINF:-1 tvg-id="Rai2" tvg-name="Rai 2" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Rai_2_-_Logo_2016.svg/960px-Rai_2_-_Logo_2016.svg.png",Rai 2
+http://team-tv.co:81/rai2/index.m3u8
+#EXTINF:-1 tvg-id="Rai3" tvg-name="Rai 3" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/Rai_3_-_Logo_2016.svg/960px-Rai_3_-_Logo_2016.svg.png",Rai 3
+http://team-tv.co:81/rai3/index.m3u8
+#EXTINF:-1 tvg-id="Rai4" tvg-name="Rai 4" tvg-logo="https://i.imgur.com/sEY21rg.png",Rai 4
+http://team-tv.co:81/rai4/index.m3u8
+#EXTINF:-1 tvg-id="Rai5" tvg-name="Rai 5" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/Rai_5_-_Logo_2017.svg/960px-Rai_5_-_Logo_2017.svg.png",Rai 5
+http://team-tv.co:81/rai5/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/0FjxXU9.png",Rai Movie
+http://team-tv.co:81/raimovie/index.m3u8
+#EXTINF:-1 tvg-id="RaiPremium" tvg-name="Rai Premium" tvg-logo="https://i.imgur.com/40g5Urz.png",Rai Premium
+http://95.141.36.9:8080/stream/170/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/9gCxiDy.png",Rai Yoyo
+http://95.141.36.9:8080/stream/156/index.m3u8
+#EXTINF:-1 tvg-id="RaiNews24" tvg-name="Rai News 24" tvg-logo="https://i.imgur.com/n2u57y3.png",Rai News 24
+https://d3k8wzt41aflvx.cloudfront.net/RAINEWS24/Live.m3u8
+#EXTINF:-1 tvg-id="RaiStoria" tvg-name="Rai Storia" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/Rai_Storia_-_Logo_2017.svg/960px-Rai_Storia_-_Logo_2017.svg.png",Rai Storia
+http://team-tv.co:81/raistoria/index.m3u8
+#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/9/98/Italiana_%282026%29.svg/revision/latest?cb=20260824144626",Italiana (Rai Scuola)
+https://d3k8wzt41aflvx.cloudfront.net/RAIScuola/Live.m3u8
+#EXTINF:-1 tvg-id="RaiItaliaNorthAmerica" tvg-name="Rai Italia (North America)" tvg-logo="https://i.imgur.com/1nN4rEP.png",Rai Italia (North America)
+https://d3k8wzt41aflvx.cloudfront.net/RAIUSA/Live.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/1nN4rEP.png",Rai Italia (South America)
+https://d3k8wzt41aflvx.cloudfront.net/RAISA/Live.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/1nN4rEP.png",Rai Italia (Asia/Australia)
+https://d3k8wzt41aflvx.cloudfront.net/RAIHD/Live.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/1nN4rEP.png",Rai Italia (Europe/Africa)
+https://d3k8wzt41aflvx.cloudfront.net/RAIEU/Live.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/tDuKkh3.png",Rai World Premium
+https://d3k8wzt41aflvx.cloudfront.net/RAIP/Live.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/Paramount_Network.svg/960px-Paramount_Network.svg.png",Paramount Network
+http://23.237.104.106:8080/USA_PARAMOUNT_NETWORK/index.m3u8
+
 
 #################################### US MILITARY ####################################
 #EXTINF:-1 group-title="US MILITARY" tvg-logo="",AFN Family/Pulse
@@ -853,14 +941,13 @@ https://live.ctbperth.net.au/hls/0/stream.m3u8
 
 
 
-
 #################################### ARAB CHANNELS ####################################
 #EXTINF:-1 group-title="ARABIC CHANNELS" tvg-logo="",Hala London
 https://halalondon-live.ercdn.net/halalondon/halalondon_1080p.m3u8
 #EXTINF:-1 group-title="ARABIC CHANNELS" tvg-logo="",roya hd
-https://live.kwikmotion.com/royatvpublic/royatv.smil/playlist.m3u8
+https://jor-redirect.vercel.app/royatv/playlist.m3u8
 #EXTINF:-1 group-title="ARABIC CHANNELS" tvg-logo="",roya comedy
-https://fast.kwikmotion.com/roya/comedy/playlist.m3u8
+https://jor-redirect.vercel.app/comedy/playlist.m3u8
 #EXTINF:-1 group-title="ARABIC CHANNELS" tvg-logo="",futur tv
 https://live.kwikmotion.com/futurelive/ftv.smil/futurepublish/futuretv_source/chunks.m3u8
 #EXTINF:-1 group-title="ARABIC CHANNELS" tvg-logo="",jadid tv
@@ -1055,6 +1142,61 @@ https://live.kwikmotion.com/sharjahtvquranlive/shqurantv.smil/playlist.m3u8
 https://entv-redirect.vercel.app/playlist.m3u8
 #EXTINF:-1 group-title="ARABIC CHANNELS" tvg-logo="",Abu Dhabi TV
 https://rtshd-redirect.vercel.app/abudhabi/playlist.m3u8
+
+#EXTINF:-1 group-title="ARABIC CHANNELS" tvg-logo="",Rotana cinema
+#EXTVLCOPT:http-referrer=https://rotana.net/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+https://rotana.hibridcdn.net/rotananet/cinema_net-7Y83PP5adWixDF93/playlist.m3u8
+
+#EXTINF:-1 group-title="ARABIC CHANNELS" tvg-logo="",Rotana misr
+#EXTVLCOPT:http-referrer=https://rotana.net/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+https://rotana.hibridcdn.net/rotananet/cinemamasr_net-7Y83PP5adWixDF93/playlist.m3u8
+
+#EXTINF:-1 group-title="ARABIC CHANNELS" tvg-logo="",Rotana classical
+#EXTVLCOPT:http-referrer=https://rotana.net/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+https://rotana.hibridcdn.net/rotananet/classical_net-7Y83PP5adWixDF93/playlist.m3u8
+
+#EXTINF:-1 group-title="ARABIC CHANNELS" tvg-logo="",Rotana comedy
+#EXTVLCOPT:http-referrer=https://rotana.net/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+https://rotana.hibridcdn.net/rotananet/comedy_net-7Y83PP5adWixDF93/playlist.m3u8
+
+#EXTINF:-1 group-title="ARABIC CHANNELS" tvg-logo="",Rotana risala
+#EXTVLCOPT:http-referrer=https://rotana.net/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+https://rotana.hibridcdn.net/rotananet/comedy_net-7Y83PP5adWixDF93/playlist.m3u8
+https://rotana.hibridcdn.net/rotananet/risala_net-7Y83PP5adWixDF93/playlist.m3u8
+
+#EXTINF:-1 group-title="ARABIC CHANNELS" tvg-logo="",watania1
+https://sw1.tanitweb.net/TunisiaTV/_definst_/watania1/playlist.m3u8?DVR
+#EXTINF:-1 group-title="ARABIC CHANNELS" tvg-logo="",watania2
+https://sw1.tanitweb.net/TunisiaTV/_definst_/watania2/playlist.m3u8?DVR
+
+#EXTINF:-1 group-title="ARABIC CHANNELS" tvg-logo="",classic rotana tv
+https://fastly.live.brightcove.com/1843594022373749545/eu-central-1/6057955906001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoiYXltc3VjLmVncmVzcy5haGc3NmwiLCJhY2NvdW50X2lkIjoiNjA1Nzk1NTkwNjAwMSIsImVobiI6ImZhc3RseS5saXZlLmJyaWdodGNvdmUuY29tIiwiaXNzIjoiYmxpdmUtcGxheWJhY2stc291cmNlLWFwaSIsInN1YiI6InBhdGhtYXB0b2tlbiIsImF1ZCI6WyI2MDU3OTU1OTA2MDAxIl0sImp0aSI6IjE4NDM1OTQwMjIzNzM3NDk1NDUifQ.AsLkcH3mNGMzO3FQqhSk6G3soXaKCYDtyjmXrJugpYE/playlist-hls.m3u8
+
+#EXTINF:-1 group-title="ARABIC CHANNELS" tvg-logo="",al-souriya-tv
+https://shd-gcp-live.edgenextcdn.net/live/bitmovin-al-souriya-tv/e3150760fa5fd62776225433b8c3d406/index.m3u8
+
+#EXTINF:-1 group-title="ARABIC CHANNELS" tvg-logo="",iShtarHD
+https://stream.ishtartv.com/live/iShtarHD/playlist.m3u8
+
+#EXTINF:-1 group-title="ARABIC CHANNELS" tvg-logo="",WATHQIYA EGY
+https://fastly.live.brightcove.com/1874402446874687174/eu-west-1/6057955906001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoiZGd4MWQ4LmVncmVzcy5mZDJ2eHIiLCJhY2NvdW50X2lkIjoiNjA1Nzk1NTkwNjAwMSIsImVobiI6ImZhc3RseS5saXZlLmJyaWdodGNvdmUuY29tIiwiaXNzIjoiYmxpdmUtcGxheWJhY2stc291cmNlLWFwaSIsInN1YiI6InBhdGhtYXB0b2tlbiIsImF1ZCI6WyI2MDU3OTU1OTA2MDAxIl0sImp0aSI6IjE4NzQ0MDI0NDY4NzQ2ODcxNzQifQ.wgcD9YVzxzEY1_nOJ1Iw7vIubOGaEVW34H5REOSw6ME/playlist-hls.m3u8
+
+#EXTINF:-1 group-title="ARABIC CHANNELS" tvg-logo="",samira tv HD
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6D:8D:1E&stream=368757&extension=ts&play_token=d8xnyixs5b
+
+#EXTINF:-1 group-title="ARABIC CHANNELS" tvg-logo="",Mangas tv
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6D:8D:1E&stream=941740&extension=ts&play_token=vORILFCWuM
+
+#EXTINF:-1 group-title="ARABIC CHANNELS" tvg-logo="",telequebic
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6D:8D:1E&stream=900652&extension=ts&play_token=buuQe6K9FH
+
+
+
 
 
 
@@ -1816,7 +1958,8 @@ http://stream.bottledesk.net/p/AwZGQwwEZA/index.m3u8?token=c1lhdWg1N0lxNldaaE12Z
 https://idman-redirect.vercel.app/playlist.m3u8
 #EXTINF:-1 group-title="SPORTS CHANNELS" tvg-logo="",ad1 tv
 https://ad1-redirect.vercel.app/playlist.m3u8
-
+#EXTINF:-1 group-title="SPORTS CHANNELS" tvg-logo="",sport_5_max
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_max/live.livx/playlist.m3u8
 
 #################################### Edu TV ####################################
 #EXTINF:-1 group-title="Edu TV" tvg-logo="",Madrassa
@@ -1902,3 +2045,5 @@ https://dash2.antik.sk/live/test_ectv_hd_1200/playlist.m3u8
 https://edge22.776740.ir.cdn.ir/hls2/tv3.m3u8
 #EXTINF:-1,1+1
 https://dash2.antik.sk/live/test_one_plus_one_int_tizen/playlist.m3u8
+#EXTINF:-1,freevisiontv
+https://cdn.freevisiontv.co.za/sttv/smil:1kzn.stream.smil/playlist.m3u8
