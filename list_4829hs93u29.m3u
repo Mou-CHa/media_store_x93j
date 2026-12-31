@@ -617,9 +617,12 @@ https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00090-blueantmedia-naturetime-samsu
 #EXTINF:-1 group-title="DOCUMENTARY" tvg-logo="",ROYA DOCU
 https://fast.kwikmotion.com/roya/documentaries/playlist.m3u8
 #EXTINF:-1 group-title="DOCUMENTARY" tvg-logo="", ASHARQ DOCU
-https://svs.itworkscdn.net/asharqdocumentarylive/asharqdocumentary.smil/asharqdocumentarypublish/asharqdocumentary_source/chunks.m3u8
+https://live-documentary.asharq.com/asharq.m3u8
 #EXTINF:-1 group-title="DOCUMENTARY" tvg-logo="",ASHARQ DISCOVERY 
-https://svs.itworkscdn.net/asharqdiscoverylive/asharqd.smil/asharqdiscoverypublish/asharqd_source/chunks.m3u8
+https://live-discovery.asharq.com/asharq.m3u8
+#EXTINF:-1 group-title="DOCUMENTARY" tvg-logo="",ASHARQ news
+https://live-news.asharq.com/asharq.m3u8
+
 #EXTINF:-1 group-title="DOCUMENTARY" tvg-logo="",jazira docu
 https://live-hls-web-ajd-ll-bp.thehlive.com/AJD/index.m3u8
 #EXTINF:-1 group-title="DOCUMENTARY" tvg-logo="",Love the Planet
@@ -872,6 +875,10 @@ https://thikrayat-redirect.vercel.app/playlist.m3u8
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-thikrayat/8cfa8fe0c96275735745b89c683b27e3/index.m3u8
 #EXTINF:-1 group-title="ARABIC CHANNELS" tvg-id="" tvg-logo="", thakafiya tv
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-thaqafeyyah/28c0d2a20dbf1dc049ce15d3973f494b/index.m3u8
+#EXTINF:-1 group-title="ARABIC CHANNELS" tvg-id="" tvg-logo="", thakafiya tv
+https://live-thaqafeyah.asharq.com/asharq.m3u8
+
+
 #EXTINF:-1 group-title="ARABIC CHANNELS" tvg-logo="",Rayan Old Qa TV
 https://alrayyancdn.vidgyor.com/pub-nooldraybinbdh/liveabr/pub-nooldraybinbdh/live_1080p/chunks_dvr.m3u8
 #EXTINF:-1 group-title="ARABIC CHANNELS" tvg-logo="",Rayan Qa TV
