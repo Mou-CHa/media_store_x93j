@@ -643,9 +643,9 @@ https://d3b73b34o7cvkq.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68
 https://origin-m6web.live.6cloud.fr/out/v1/6play/6play-gulli/cmaf_q2hyb21h/hls-short-sd.m3u8
 #EXTINF:-1 group-title="KIDS CHANNELS" tvg-logo="",gulli_hls_sd
 https://lbcdn.6cloud.fr/resource/m6web/l/gulli_hls_sd_short_q2hyb21h.m3u8?groups[]=m6web-live-gulli_ext
-#EXTINF:-1 group-title="ARABIC CHANNELS" tvg-logo="",Mangas tv
+#EXTINF:-1 group-title="KIDS CHANNELS" tvg-logo="",Mangas tv
 http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6D:8D:1E&stream=941740&extension=ts&play_token=vORILFCWuM
-#EXTINF:-1 group-title="ARABIC CHANNELS" tvg-logo="",telequebic
+#EXTINF:-1 group-title="KIDS CHANNELS" tvg-logo="",telequebic
 http://main.light-ott.net:80/play/live.php?mac=00:1A:79:6D:8D:1E&stream=900652&extension=ts&play_token=buuQe6K9FH
 
 
@@ -682,9 +682,9 @@ https://live-news.asharq.com/asharq.m3u8
 https://live-hls-web-ajd-ll-bp.thehlive.com/AJD/index.m3u8
 #EXTINF:-1 group-title="DOCUMENTARY" tvg-logo="",AL ARABY KW
 https://kwtktvata.cdn.mangomolo.com/ktva/smil:tktva.stream.smil/chunklist_t1.m3u8
-#EXTINF:-1 group-title="ARABIC CHANNELS" tvg-logo="",WATHQIYA EGY
+#EXTINF:-1 group-title="DOCUMENTARY CHANNELS" tvg-logo="",WATHQIYA EGY
 https://fastly.live.brightcove.com/1874402446874687174/eu-west-1/6057955906001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoiZGd4MWQ4LmVncmVzcy5mZDJ2eHIiLCJhY2NvdW50X2lkIjoiNjA1Nzk1NTkwNjAwMSIsImVobiI6ImZhc3RseS5saXZlLmJyaWdodGNvdmUuY29tIiwiaXNzIjoiYmxpdmUtcGxheWJhY2stc291cmNlLWFwaSIsInN1YiI6InBhdGhtYXB0b2tlbiIsImF1ZCI6WyI2MDU3OTU1OTA2MDAxIl0sImp0aSI6IjE4NzQ0MDI0NDY4NzQ2ODcxNzQifQ.wgcD9YVzxzEY1_nOJ1Iw7vIubOGaEVW34H5REOSw6ME/playlist-hls.m3u8
-#EXTINF:-1 group-title="ARABIC CHANNELS" tvg-logo="",AD Nat Geo HD
+#EXTINF:-1 group-title="DOCUMENTARY CHANNELS" tvg-logo="",AD Nat Geo HD
 http://185.9.2.18/chid_597/index.m3u8
 
 #EXTINF:-1 group-title="DOCUMENTARY" tvg-logo="",Love the Planet
