@@ -1035,6 +1035,7 @@ https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-5/ee6b000cee0629411b666ab
 #EXTVLCOPT:http-referrer=https://ar.ifilmtv.ir/
 https://live.presstv.co.uk/hls/ifilmar.m3u8
 #EXTINF:-1 group-title="ARABIC CHANNELS" tvg-id="" tvg-logo="",ifilm en
+#EXTVLCOPT:network-caching=1000
 https://live.presstv.co.uk/hls/ifilmen.m3u8
 
 #EXTINF:-1 group-title="ARABIC CHANNELS" tvg-logo="", Tele Liban
