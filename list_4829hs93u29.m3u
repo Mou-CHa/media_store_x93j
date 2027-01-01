@@ -732,7 +732,9 @@ https://d1dagx0hs2fkxs.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68
 #EXTINF:-1 group-title="US CHANNELS" tvg-logo="",abc-news
 https://abc-news-dmd-streams-1.akamaized.net/out/v1/701126012d044971b3fa89406a440133/index.m3u8
 #EXTINF:-1 group-title="US CHANNELS" tvg-logo="",hallmark
+#EXTVLCOPT:network-caching=1000
 http://4.30.180.36:8420/hallmark/index.m3u8?token=test
+
 #EXTINF:-1 group-title="US CHANNELS" tvg-logo="",lifetime
 http://4.30.180.36:8420/lifetime/index.m3u8?token=test
 #EXTINF:-1 group-title="US CHANNELS" tvg-logo="",hbo2
